@@ -6,30 +6,33 @@
 ===================================================== */
 
 :root {
-  /* One bold colour, everything else monochrome.
-     To try a different bold colour, change --color-accent
-     (and --color-accent-rgb) only. Keep it bright enough
-     for black text on top of it. */
-  --color-accent: #FF4F12;
-  --color-accent-rgb: 255, 79, 18;
-  --color-on-accent: #0E0E0E;
+  /* Editorial palette: cream and sand neutrals, one burnt orange.
+     The orange is dark enough to be used as small text on the
+     cream and sand backgrounds, and white text sits on it well. */
+  --color-accent: #B8431C;
+  --color-accent-rgb: 184, 67, 28;
+  --color-on-accent: #FFFFFF;
 
-  --color-primary: #0E0E0E;      /* ink: dark sections and headings */
-  --color-primary-rgb: 14, 14, 14;
-  --color-secondary: #F4F4F1;    /* paper: light sections */
+  --color-primary: #1C1C1C;      /* ink: headings and main text */
+  --color-primary-rgb: 28, 28, 28;
+  --color-secondary: #FFFDF9;    /* cream page */
+  --color-sand: #F6F1EA;         /* alternate sections */
   --color-surface: #FFFFFF;      /* cards */
-  --color-soft: #E9E9E5;         /* tags, pills */
-  --color-soft-hover: #DCDCD7;
+  --color-soft: #F1EADF;         /* tags, photo background */
+  --color-soft-hover: #E7DDCE;
 
-  --color-text: #1A1A1A;
-  --color-muted: #545454;
-  --color-border: #DADAD5;
+  --color-text: #1C1C1C;
+  --color-muted: #5E5E5E;
+  --color-border: #E4DCD0;
 
   --color-success: #2F855A;
   --color-error: #C53030;
 
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
   --transition: all 0.3s ease;
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
 }
 
 /* =====================================================
@@ -51,7 +54,7 @@ body,
 body {
   background: var(--color-secondary);
   color: var(--color-text);
-  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: var(--font-sans);
   line-height: 1.6;
 }
 

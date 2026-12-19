@@ -2486,3 +2486,479 @@ MOBILE
   border: none;
   box-shadow: none;
 }
+
+/* ==========================================================
+   EDITORIAL THEME
+   Light cream page, serif headings, burnt orange only in
+   lines, underlines and the typed headline words.
+   These rules come last on purpose so they win over the
+   earlier dark-section styles.
+========================================================== */
+
+/* ---------- Type ---------- */
+
+h1,
+h2,
+h3,
+.hero-name,
+.hero-headline,
+.about-title,
+.logo {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+
+/* ---------- Header ---------- */
+
+.header {
+  background: var(--color-secondary);
+  border-top: 6px solid var(--color-accent);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: none;
+}
+
+.logo {
+  color: var(--color-primary);
+  font-style: italic;
+  letter-spacing: 0;
+}
+
+.logo:hover {
+  color: var(--color-accent);
+}
+
+.menu-toggle {
+  color: var(--color-primary);
+}
+
+.menu-toggle:hover {
+  color: var(--color-accent);
+}
+
+.navigation-menu {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.navigation-menu .nav-menu button,
+.navigation-menu .nav-menu a {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 0;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-primary);
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.navigation-menu .nav-menu li:last-child button {
+  border-bottom: none;
+}
+
+.navigation-menu .nav-menu button:hover,
+.navigation-menu .nav-menu a:hover {
+  color: var(--color-accent);
+}
+
+/* ---------- Buttons become underlined links ---------- */
+
+.btn,
+.view-projects-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0;
+  border: none;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--color-primary);
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-primary);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-primary,
+.view-projects-btn {
+  background: none;
+  color: var(--color-primary);
+  border-bottom-color: var(--color-accent);
+}
+
+.btn-primary::after {
+  content: "→";
+}
+
+.btn:hover,
+.view-projects-btn:hover {
+  transform: none;
+  background: none;
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+.btn-outline {
+  color: var(--color-primary);
+}
+
+.hero-buttons {
+  gap: 2rem;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  background: var(--color-secondary);
+}
+
+.hero-greeting {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.hero-name {
+  color: var(--color-primary);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -1.5px;
+  line-height: 1;
+}
+
+.hero-roles li {
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  color: var(--color-muted);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero-roles li + li::before {
+  content: "·";
+  margin-right: 0.5rem;
+  color: var(--color-accent);
+}
+
+.hero-headline {
+  color: var(--color-primary);
+  font-weight: 400;
+  letter-spacing: -0.3px;
+}
+
+.typed-lead {
+  color: var(--color-primary);
+}
+
+.typed-text {
+  color: var(--color-accent);
+  font-style: italic;
+}
+
+.typed-toggle {
+  border-color: var(--color-border);
+  color: var(--color-muted);
+}
+
+.typed-toggle:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.hero-description {
+  color: var(--color-muted);
+}
+
+.hero-socials a {
+  color: var(--color-primary);
+}
+
+.hero-socials a:hover {
+  color: var(--color-accent);
+}
+
+/* Photo: soft oval with a thin orange ring behind it */
+.hero-image-card {
+  background: var(--color-soft);
+  border-radius: 999px 999px 24px 24px;
+  box-shadow: none;
+}
+
+.hero-circle {
+  background: transparent;
+  border: 2px solid var(--color-accent);
+  opacity: 1;
+}
+
+/* ---------- Section labels: orange text, thin line ---------- */
+
+.section-label,
+.technologies .section-label,
+.featured-projects .section-label {
+  color: var(--color-accent);
+}
+
+.section-label::before {
+  height: 2px;
+}
+
+/* ---------- Light sections alternate cream and sand ---------- */
+
+.about-section,
+.featured-projects {
+  background: var(--color-secondary);
+}
+
+.technologies,
+.certifications-section {
+  background: var(--color-sand);
+}
+
+.about-title {
+  color: var(--color-primary);
+}
+
+/* ---------- Cards: flat, thin left line in orange ---------- */
+
+.about-card {
+  background: transparent;
+  border: none;
+  border-left: 3px solid var(--color-accent);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0.5rem 0 0.5rem 1.25rem;
+}
+
+.about-card:hover {
+  transform: none;
+}
+
+.about-card-icon {
+  background: transparent;
+  box-shadow: none;
+  width: auto;
+  height: auto;
+  justify-content: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.about-card svg {
+  color: var(--color-accent);
+}
+
+.about-card h3 {
+  font-size: 1.2rem;
+}
+
+.project-card,
+.certification-card,
+.value-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.project-card:hover,
+.certification-card:hover,
+.value-card:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: var(--color-accent);
+}
+
+.certification-thumbnail {
+  border-radius: 6px 6px 0 0;
+}
+
+.project-image {
+  background: var(--color-soft);
+}
+
+.project-content h3 {
+  color: var(--color-primary);
+}
+
+.project-stage {
+  color: var(--color-accent);
+}
+
+.project-tag {
+  background: var(--color-sand);
+  color: var(--color-primary);
+}
+
+.project-tag:hover {
+  background: var(--color-soft-hover);
+}
+
+.certification-status {
+  background: var(--color-sand);
+  color: var(--color-primary);
+}
+
+.credential-link,
+.project-links a {
+  color: var(--color-primary);
+  border-bottom: 1px solid var(--color-accent);
+  padding-bottom: 1px;
+}
+
+.credential-link:hover,
+.project-links a:hover {
+  color: var(--color-accent);
+  text-decoration: none;
+  transform: none;
+}
+
+.status-dot {
+  background: var(--color-accent);
+}
+
+/* ---------- Contact ---------- */
+
+.cta {
+  background: var(--color-sand);
+  padding: 3rem 0;
+}
+
+.cta-content {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-accent);
+  border-radius: 6px;
+  padding: 2rem 2.5rem;
+}
+
+.cta-left h2 {
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.cta-description {
+  color: var(--color-muted);
+}
+
+.cta .section-label {
+  color: var(--color-accent);
+}
+
+.cta-divider {
+  background: var(--color-border);
+}
+
+.contact-icon {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.contact-item span,
+.contact-item a {
+  color: var(--color-primary);
+}
+
+.contact-item a:hover {
+  color: var(--color-accent);
+}
+
+.cta-dots,
+.cta-circle {
+  display: none;
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  background: var(--color-secondary);
+  border-top: 1px solid var(--color-border);
+}
+
+.footer p,
+.portfolio-note {
+  color: var(--color-muted);
+}
+
+/* ---------- About page ---------- */
+
+.about-hero,
+.about-future {
+  background: var(--color-sand);
+  color: var(--color-primary);
+}
+
+.about-hero h1 {
+  color: var(--color-primary);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -1.5px;
+}
+
+.about-intro,
+.about-future > .about-container > p,
+.about-project-link p {
+  color: var(--color-muted);
+}
+
+.about-future h2 {
+  color: var(--color-primary);
+}
+
+.about-story,
+.about-values {
+  background: var(--color-secondary);
+}
+
+.about-transition {
+  background: var(--color-sand);
+}
+
+.about-story h2,
+.about-transition h2,
+.about-values h2,
+.value-card h3 {
+  color: var(--color-primary);
+}
+
+.about-project-link {
+  border-top-color: var(--color-border);
+}
+
+.back-button {
+  color: var(--color-muted);
+}
+
+.back-button:hover {
+  color: var(--color-accent);
+}
+
+@media (max-width: 992px) {
+  .hero-buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-buttons {
+    flex-direction: row;
+    width: auto;
+  }
+
+  .hero-buttons .btn {
+    width: auto;
+  }
+
+  .cta-content {
+    padding: 1.5rem 1.25rem;
+  }
+}
+
+.credential-link {
+  align-self: flex-start;
+}
