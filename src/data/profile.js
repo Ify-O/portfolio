@@ -74,8 +74,13 @@ export const EXPERTISE = [
     text: "I design and build AI agents and automations with Claude and Gemini that take repetitive work off a team's plate. Kiakia, my customer inbox, connects to Claude through MCP so an assistant can draft replies for a person to approve.",
   },
   {
+    icon: "growth",
+    title: "Business & Client Growth",
+    text: "8+ years in sales and client relationships, including founding and scaling my own B2B business.",
+  },
+  {
     icon: "chart",
-    title: "AI in Paid Media",
+    title: "Paid Media",
     text: "High-value Google Ads accounts and paid social on Meta and TikTok, with AI speeding up research, ad copy, testing and reporting.",
   },
   {
@@ -86,7 +91,7 @@ export const EXPERTISE = [
   {
     icon: "web",
     title: "Landing Pages & Web Apps",
-    text: "Fast, secure and accessible sites and apps, built with AI assistance in React, Node and Python.",
+    text: "Fast, secure and accessible sites and apps in React, Node.js, Express and Python, with AI speeding up the build.",
   },
   {
     icon: "cloud",
@@ -97,11 +102,6 @@ export const EXPERTISE = [
     icon: "shield",
     title: "Responsible AI",
     text: "Privacy by design, encrypted customer data, clear consent and human review for the decisions that matter.",
-  },
-  {
-    icon: "growth",
-    title: "Business & Client Growth",
-    text: "8+ years in sales and client relationships, including founding and scaling my own B2B business.",
   },
 ];
 
@@ -280,7 +280,7 @@ export const PROJECTS = [
     problem:
       "Small businesses that sell through chat lose customers when replies are slow and messages are scattered across apps.",
     action:
-      "Designed and built, with Claude, one inbox for every channel. It ranks who is waiting longest, turns voice notes into text, sends payment links, and connects to Claude so an assistant can draft replies for the owner to approve.",
+      "Built one inbox for every channel with a Python, FastAPI and PostgreSQL back end and a React and TypeScript front end, run with Docker. It ranks who is waiting longest, turns voice notes into text and sends payment links. Through the Anthropic API and MCP, Claude can draft replies that the owner approves before anything is sent. I used Claude as a coding assistant to build faster, with every change reviewed and covered by automated tests.",
     result:
       "A working product with a demo mode across six platforms, customer privacy controls, and export of opted-in customers to Google Ads.",
     tags: ["AI agent", "Claude", "MCP", "Python", "FastAPI", "PostgreSQL", "React"],
@@ -294,10 +294,10 @@ export const PROJECTS = [
     problem:
       "A digital agency needed a site that takes bookings and enquiries without putting client data at risk.",
     action:
-      "Built it with AI assistance in Node and Express: every form field encrypted, a two-factor admin area, email-confirmed bookings, and accessibility checked throughout.",
+      "Built with Node.js and Express, plain HTML, CSS and JavaScript: every form field encrypted with AES-256-GCM, a two-factor admin area, email-confirmed bookings, CSRF protection, a strict content security policy and accessibility checked throughout. Claude helped me build and review faster; the security work is verified by automated tests.",
     result:
       "Every finding from an independent security review fixed and covered by automated tests. Launching soon.",
-    tags: ["Node.js", "Express", "Encryption", "2FA", "Accessibility"],
+    tags: ["Node.js", "Express", "AES-256-GCM", "2FA", "CSP", "Accessibility"],
   },
   {
     title: "Wholesale Accessories Hub",
@@ -307,7 +307,7 @@ export const PROJECTS = [
     problem:
       "Retailers needed an easy way to discover a wholesale range and get in touch.",
     action:
-      "Built a responsive multi-page site with contact automation, WhatsApp integration and form handling.",
+      "Built a responsive multi-page catalogue site in HTML, CSS and JavaScript, with contact automation, WhatsApp integration and form handling, deployed on Netlify.",
     result: "Live on Netlify, with enquiries routed straight to the business.",
     tags: ["HTML", "CSS", "JavaScript", "Netlify", "WhatsApp"],
     live: "https://wholesaleaccessorieshub.netlify.app/",
