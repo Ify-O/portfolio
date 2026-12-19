@@ -31,6 +31,8 @@ import {
   SiVercel,
   SiSupabase,
   SiDocker,
+  SiMeta,
+  SiTiktok,
 } from "react-icons/si";
 
 import { TbAddressBook, TbDatabase, TbBriefcase, TbSend } from "react-icons/tb";
@@ -46,6 +48,8 @@ const ROWS = [
       { icon: <SiGoogleads />, name: "Google Ads" },
       { icon: <SiGoogleanalytics />, name: "GA4" },
       { icon: <SiGoogletagmanager />, name: "Tag Manager" },
+      { icon: <SiMeta />, name: "Meta Ads" },
+      { icon: <SiTiktok />, name: "TikTok Ads" },
       { icon: <TbAddressBook />, name: "Sales CRM" },
       { icon: <TbBriefcase />, name: "Salesforce" },
       { icon: <TbSend />, name: "Apollo.io" },

@@ -35,16 +35,16 @@ export const HEADLINE_SCREEN_READER_TEXT =
 export const ROLES = ["AI & Automation", "Paid Media", "Web & Cloud"];
 
 export const PROOF_POINTS = [
-  { value: "6 yrs", label: "Building and leading a B2B business" },
+  { value: "8+ yrs", label: "Sales, business development and client relationships" },
+  { value: "Google Ads", label: "Search Certified, managing high-value accounts" },
   { value: "AWS", label: "Certified Cloud Practitioner" },
   { value: "Master's", label: "in Management, Magna Cum Laude" },
-  { value: "600 h", label: "Full-stack web development training" },
 ];
 
 // ---------- About ----------
 
 export const BIO =
-  "I'm a paid media and AI professional with a founder's background. I built and ran a B2B wholesale business for six years, earned a Master's in Management, and trained in full-stack development and AWS cloud.";
+  "I'm a High-Value Account Manager in Google Ads, working with clients across the UK and Ireland, with 8+ years in sales, business development and client relationships. Before that, I founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue. I bring AI, cloud and web development skills to everything I do.";
 
 export const MISSION =
   "Put AI to work where it saves a team time and wins them customers: in their campaigns, their CRM and their website.";
@@ -53,15 +53,17 @@ export const TOP_SKILLS = [
   "AI automation",
   "Claude & Gemini",
   "Google Ads",
-  "Account management",
-  "CRM & pipeline management",
+  "Meta & TikTok ads",
+  "Strategic account management",
+  "Upselling & revenue growth",
   "Lead generation",
-  "Business development",
-  "Client relationships",
+  "Customer retention",
+  "CRM & pipeline management",
   "Negotiation",
+  "Supplier management",
   "Web development",
   "AWS cloud",
-  "Data analysis",
+  "Python & SQL",
 ];
 
 export const EXPERTISE = [
@@ -74,7 +76,7 @@ export const EXPERTISE = [
   {
     icon: "chart",
     title: "Paid Media",
-    text: "Google Ads campaigns and client accounts, with AI speeding up research, copy and reporting.",
+    text: "Google Ads account growth and paid social on Meta and TikTok, with AI speeding up research, copy and reporting.",
   },
   {
     icon: "plug",
@@ -94,44 +96,87 @@ export const EXPERTISE = [
   {
     icon: "growth",
     title: "Business & Client Growth",
-    text: "Six years founding and running a business: sales, negotiation, suppliers and account management.",
+    text: "8+ years in sales and client relationships, including founding and scaling my own B2B business.",
   },
 ];
 
 export const EXPERIENCE = [
   {
-    role: "Founder",
-    company: "Trinillian Digital",
-    period: "Present",
+    role: "High-Value Account Manager, Google Ads",
+    company: "TP · UK & Ireland",
+    period: "Current role",
     points: [
-      "Agency offering paid media (Google, Meta, TikTok, LinkedIn ads), AI and CRM integration, chatbots and websites.",
-      "Built the agency website with AI assistance: encrypted forms, two-factor admin and accessibility built in.",
+      "Build relationships with high-value Google Ads clients across the UK and Ireland.",
+      "Find optimisation and growth opportunities in their accounts and pitch strategic solutions that drive revenue growth.",
     ],
   },
   {
-    role: "Freelance Social Media & Customer Support Specialist",
-    company: "The Props and Interior Brand, Lagos",
-    period: "2025 to 2026",
+    role: "Sales & Digital Customer Engagement Specialist",
+    company: "The Props & Interiors Brand · Freelance, remote",
+    period: "Mar 2025 to Jun 2026",
     points: [
-      "Managed customer enquiries and orders across email and social media.",
-      "Supported lead generation, with 5% of generated leads converting into returning clients.",
-      "Contributed to sales and marketing strategies that increased e-commerce conversion rates by 10%.",
+      "Planned and managed paid social campaigns on Meta (Facebook, Instagram, WhatsApp) and TikTok: setup, audience targeting, budgets, and writing and testing ad creative.",
+      "Qualified and nurtured inbound leads from paid campaigns, moving more of them through the pipeline to a sale.",
+      "Used AI and digital tools to make engagement and communication workflows faster and more effective.",
     ],
   },
   {
-    role: "Founder & Business Development Lead",
-    company: "Rubya4dables Enterprise, Lagos",
-    period: "2017 to 2022",
+    role: "Founder & Operations Lead",
+    company: "Rubya4dables Enterprise · Nigeria",
+    period: "Apr 2017 to Aug 2022",
     points: [
-      "Founded and grew a B2B wholesale business, managing the full sales cycle from lead generation to retention.",
-      "Built 80+ returning customers within two years, many reordering every 2 to 3 weeks.",
-      "Created a complementary business that increased sales by 15% and grew the client base by 20%.",
-      "Managed up to 15 suppliers and supported a team of 6.",
+      "Founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue.",
+      "Served an estimated 300 to 500+ B2B customers, with 80+ returning clients within two years, many reordering every 2 to 3 weeks.",
+      "Launched a complementary business line that grew sales by 15% and the client base by 20%.",
+      "Built digital acquisition channels from zero to a combined audience of 5,000+ across Instagram, Telegram, WhatsApp and TikTok.",
+      "Sold across Africa, Europe, the UK and the US, and managed 10+ international supplier partnerships and a team of eight.",
+    ],
+  },
+  {
+    role: "Brand Activation Executive",
+    company: "Guinness Nigeria · Contract",
+    period: "Sep 2016 to Dec 2016",
+    points: [
+      "Ran on-site brand activations and trade promotions with hospitality venues, meeting targets and growing product visibility.",
+    ],
+  },
+  {
+    role: "Intern, Broadcasting",
+    company: "City 105.1 FM · Lagos",
+    period: "Mar 2015 to Sep 2015",
+    points: [
+      "Content creation, audio editing, presentation and day-to-day broadcasting operations.",
+    ],
+  },
+  {
+    role: "Sales and Customer Service Associate",
+    company: "Numark Pharmaceutical · Lagos",
+    period: "Oct 2009 to Jan 2012",
+    points: [
+      "Led the move from manual stock management to a digital inventory and CRM system.",
     ],
   },
 ];
 
 export const CERTIFICATIONS = [
+  {
+    title: "Google Ads Search Certification",
+    issuer: "Google",
+    year: "2026",
+    link: "https://skillshop.credential.net/e2ced142-1eaf-42f0-886d-f4cb11dfadb3",
+  },
+  {
+    title: "Foundations of AI-Powered Search Ads for Strategists",
+    issuer: "Google",
+    year: "2026",
+    link: "https://skillshop.credential.net/0b3835bf-5a77-4a7b-8a7c-90187a12b8dd",
+  },
+  {
+    title: "Create and Convert Demand with Demand Gen",
+    issuer: "Google",
+    year: "2026",
+    link: "https://skillshop.credential.net/90441db1-b6ba-4697-a97a-ac354d2e2723",
+  },
   {
     title: "AWS Certified Cloud Practitioner",
     issuer: "Amazon Web Services",
@@ -153,6 +198,18 @@ export const CERTIFICATIONS = [
     image: awsRestartCertificate,
   },
   {
+    title: "Introduction to Python",
+    issuer: "DataCamp",
+    year: "2026",
+    link: "https://www.datacamp.com/completed/statement-of-accomplishment/course/98e86910517914877aba3815483a2515559e15ce",
+  },
+  {
+    title: "Google Workspace: Sheets, Parts 1 to 3",
+    issuer: "Google",
+    year: "2025",
+    link: "https://edu.exceedlms.com/student/award/bd9gXVChNKbUWRDR3Zp6id5f",
+  },
+  {
     title: "Forward Program: Digital Transformation, Leadership, Problem Solving",
     issuer: "McKinsey & Company",
     year: "Completed",
@@ -164,41 +221,37 @@ export const CERTIFICATIONS = [
     issuer: "ALX Africa",
     year: "Completed",
   },
-  {
-    title: "Virtual Assistant & Project Management",
-    issuer: "ALX Africa",
-    year: "Completed",
-  },
-  {
-    title: "Google Sheets: Data Analysis, Dashboards & Reporting",
-    issuer: "Google Sheets certifications",
-    year: "Completed",
-  },
 ];
 
 export const EDUCATION = [
   {
-    title: "Master in Management",
+    title: "Master of Business Management",
     school: "EU Business School, Barcelona (with UCAM degree)",
-    period: "2022 to 2025",
+    period: "Sep 2022 to Jul 2025",
     note: "Magna Cum Laude",
     images: [mastersDiploma, ucamDiploma],
   },
   {
-    title: "Web & Software Development",
+    title: "Software & Web Development",
     school: "MigraCode Barcelona",
-    period: "2025 to 2026",
-    note: "600 hours: HTML/CSS, JavaScript, React, Node, databases",
+    period: "Nov 2025 to Jul 2026",
+    note: "600+ hours: HTML/CSS, JavaScript, React, Node, SQL, Python, Agile teamwork",
     images: [webDevCertificate],
   },
   {
-    title: "BA Theatre Arts (Communication)",
+    title: "AWS re/Start, Cloud Computing",
+    school: "MigraCode Barcelona with Amazon Web Services",
+    period: "Oct 2024 to Apr 2025",
+    note: "EC2, S3, IAM, CloudFormation, networking and security",
+  },
+  {
+    title: "BA (Hons) Theatre Arts",
     school: "University of Ibadan, Nigeria",
     period: "2012 to 2016",
     note: "Second Class Upper",
   },
   {
-    title: "Diploma in Mass Communication",
+    title: "Higher National Diploma, Mass Communication",
     school: "University of Ibadan, Nigeria",
     period: "2011",
   },
