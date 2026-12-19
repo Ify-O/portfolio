@@ -17,20 +17,19 @@ import wholesaleImage from "../assets/wholesale-hub.jpg";
 
 // ---------- Hero ----------
 
-export const HEADLINE_LEAD = "I help teams";
+export const HEADLINE_LEAD = "I turn business problems into";
 
 export const HEADLINE_PHRASES = [
-  "integrate AI into their daily workflows.",
-  "build AI agents that take work off their plate.",
-  "turn their data into clear decisions.",
-  "automate the busywork between their tools.",
-  "grow revenue with smarter paid media.",
-  "launch fast, secure landing pages.",
-  "scale with confidence in the cloud.",
+  "AI agents that do real work.",
+  "campaigns that grow revenue.",
+  "workflows that run themselves.",
+  "sales pipelines that connect.",
+  "data you can act on.",
+  "solutions that launch fast and scale.",
 ];
 
 export const HEADLINE_SCREEN_READER_TEXT =
-  "I help teams integrate AI into their daily workflows, build AI agents that take work off their plate, turn their data into clear decisions, automate the busywork between their tools, grow revenue with smarter paid media, launch fast, secure landing pages, and scale with confidence in the cloud.";
+  "I turn business problems into AI agents that do real work, campaigns that grow revenue, workflows that run themselves, sales pipelines that connect, data you can act on, and solutions that launch fast and scale.";
 
 export const ROLES = ["AI & Automation", "Paid Media", "Web & Cloud"];
 
