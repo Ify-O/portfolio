@@ -1,242 +1,136 @@
-import {
-  FaAws,
-  FaGithub,
-  FaBookOpen,
-  FaReact,
-  FaJsSquare,
-  FaCss3Alt,
-  FaNodeJs,
-  FaExternalLinkAlt,
-  FaServer,
-  FaSyncAlt,
-  FaCode,
-  FaShieldAlt,
-  FaCog,
-} from "react-icons/fa";
+import { FaGithub, FaBookOpen } from "react-icons/fa";
+import { TbPlayerPlay, TbMessages, TbShieldLock, TbBuildingStore } from "react-icons/tb";
 
-import {
-  SiExpress,
-  SiHtml5,
-  SiGit,
-  SiNetlify,
-  SiRender,
-} from "react-icons/si";
+import { PROJECTS } from "../../../data/profile";
 
-import awsProject from "../../../assets/aws-three-tier.png";
-import investIQ from "../../../assets/InvestIQ.jpg";
-import chatApp from "../../../assets/chat-app.png";
+// Typographic covers for projects without a screenshot yet
+const COVER_ICONS = {
+  inbox: <TbMessages />,
+  shield: <TbShieldLock />,
+  store: <TbBuildingStore />,
+};
 
-const projects = [
-  {
-    title: "AWS Three-Tier Web Architecture",
+function ProjectCover({ project }) {
+  if (project.image) {
+    return (
+      <div className="project-image">
+        <img
+          src={project.image}
+          alt={`${project.title} preview`}
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    );
+  }
 
-    stage: "Presentation Tier · Part 1",
+  return (
+    <div className="project-image project-cover" aria-hidden="true">
+      <span className="cover-icon">{COVER_ICONS[project.cover]}</span>
+      <span className="cover-title">{project.title}</span>
+    </div>
+  );
+}
 
-    image: awsProject,
-
-    description:
-      "A hands-on AWS project focused on building a secure and scalable three-tier web architecture. The presentation tier is currently complete using Amazon S3 and CloudFront, with the application and data tiers planned as the project progresses.",
-
-    status: "in-progress",
-
-    tags: [
-      { icon: <FaAws />, name: "S3" },
-      { icon: <FaAws />, name: "CloudFront" },
-      { icon: <FaAws />, name: "OAC" },
-      { icon: <FaAws />, name: "IAM" },
-      { icon: <FaAws />, name: "VPC" },
-    ],
-
-    documentation:
-      "https://nextwork.ai/amused_purple_shy_whio/docs/aws-networks-cloudfront",
-
-    github: "#",
-
-    live: "#",
-  },
-
-  {
-    title: "Investment IQ",
-
-    stage: "MVP · Completed",
-
-    image: investIQ,
-
-    description:
-      "An ethical investment questionnaire designed to help beginner investors understand their investment preferences and explore values-aligned portfolio options. I contributed to the product design and development of the MVP, applying React, JavaScript, and CSS to create a beginner-friendly experience.",
-
-    status: "completed",
-
-    tags: [
-      { icon: <FaReact />, name: "React" },
-      { icon: <FaJsSquare />, name: "JavaScript" },
-      { icon: <SiHtml5 />, name: "HTML5" },
-      { icon: <FaCss3Alt />, name: "CSS" },
-      { icon: <SiGit />, name: "Git" },
-      { icon: <FaGithub />, name: "GitHub" },
-    ],
-
-    documentation: "#",
-
-    github: "https://github.com/jannahpitogo/investIQ",
-
-    live: "https://investiq-migracode.netlify.app/",
-  },
-
-  {
-    title: "Real-Time Chat Application",
-
-    stage: "REST API & HTTP Polling · Completed",
-
-    image: chatApp,
-
-    description:
-      "A real-time chat application built to explore client-server communication using HTTP polling and RESTful APIs. The project includes message creation, retrieval, editing, deletion, reactions, request validation, CORS configuration, environment variables, and API error handling.",
-
-    status: "completed",
-
-    tags: [
-      { icon: <FaNodeJs />, name: "Node.js" },
-      { icon: <SiExpress />, name: "Express" },
-      { icon: <SiNetlify />, name: "Netlify" },
-      { icon: <SiRender />, name: "Render" },
-      { icon: <FaServer />, name: "REST API" },
-      { icon: <FaSyncAlt />, name: "HTTP Polling" },
-      { icon: <FaCode />, name: "Fetch API" },
-      { icon: <FaShieldAlt />, name: "CORS" },
-      { icon: <FaCog />, name: "Environment Variables" },
-    ],
-
-    documentation: "#",
-
-    github: "https://github.com/Ify-O/Chat-App",
-
-    live: "https://mc-chatapp.netlify.app/",
-  },
-];
+function ExternalLink({ href, icon, children }) {
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer">
+      {icon}
+      <span>{children}</span>
+      <span className="sr-only"> (opens in a new tab)</span>
+    </a>
+  );
+}
 
 export default function FeaturedProjects() {
   return (
     <section id="projects" className="featured-projects">
       <div className="container-custom">
-        {/* HEADING */}
         <div className="projects-heading" data-reveal>
-          <p className="section-label">FEATURED PROJECTS</p>
+          <p className="section-label">SELECTED WORK</p>
 
-          <h2>Selected work</h2>
+          <h2>What I have built, and what changed</h2>
 
           <p className="section-description">
-            Things I have designed and built across web, cloud and software,
-            each one solving a real problem.
+            Each project in three parts: the problem, what I did, and the
+            result.
           </p>
         </div>
 
-        {/* PROJECT CARDS */}
         <div className="projects-grid">
-          {projects.map((project, index) => (
+          {PROJECTS.map((project, index) => (
             <article
-              data-reveal
-              style={{ "--delay": `${index * 120}ms` }}
-              className={`project-card ${
-                project.status === "in-progress"
-                  ? "project-in-progress"
-                  : ""
-              }`}
+              className={`project-card ${project.featured ? "project-featured" : ""}`}
               key={project.title}
+              data-reveal
+              style={{ "--delay": `${(index % 3) * 120}ms` }}
             >
-              {/* PROJECT IMAGE */}
-              <div className="project-image">
-                <img
-                  src={project.image}
-                  alt={`${project.title} project preview`}
-                  loading="lazy"
-                  decoding="async"
-                />
+              <ProjectCover project={project} />
 
-                {project.status === "in-progress" && (
-                  <div className="project-overlay">
-                    <span className="status-badge">In Progress</span>
-                  </div>
-                )}
-              </div>
-
-              {/* PROJECT CONTENT */}
               <div className="project-content">
-                <span className="project-stage">
-                  {project.stage}
-                </span>
+                <span className="project-stage">{project.category}</span>
 
-                <div className="project-title-row">
-                  <h3>{project.title}</h3>
+                <h3>{project.title}</h3>
 
-                  {project.status === "in-progress" && (
-                    <span
-                      className="status-dot"
-                      aria-label="Project in progress"
-                    ></span>
-                  )}
-                </div>
+                <dl className="project-story">
+                  <div>
+                    <dt>Problem</dt>
+                    <dd>{project.problem}</dd>
+                  </div>
+                  <div>
+                    <dt>What I did</dt>
+                    <dd>{project.action}</dd>
+                  </div>
+                  <div className="story-result">
+                    <dt>Result</dt>
+                    <dd>{project.result}</dd>
+                  </div>
+                </dl>
 
-                <p className="project-description">
-                  {project.description}
-                </p>
-
-                {/* TECHNOLOGY TAGS */}
-                <div className="project-tags">
+                <ul className="project-tags" aria-label="Built with">
                   {project.tags.map((tag) => (
-                    <span
-                      className="project-tag"
-                      key={tag.name}
-                    >
-                      <span className="tag-icon">
-                        {tag.icon}
-                      </span>
-
-                      {tag.name}
-                    </span>
+                    <li className="project-tag" key={tag}>
+                      {tag}
+                    </li>
                   ))}
-                </div>
+                </ul>
 
-                {/* PROJECT LINKS */}
                 <div className="project-links">
-                  {project.documentation !== "#" && (
+                  {project.live && (
                     <a
-                      href={project.documentation}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <FaBookOpen />
-                      <span>Documentation</span>
-                    </a>
-                  )}
-
-                  {project.github !== "#" && (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <FaGithub />
-                      <span>GitHub</span>
-                    </a>
-                  )}
-
-                  {project.live !== "#" && (
-                    <a
+                      className="try-it"
                       href={project.live}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      <FaExternalLinkAlt />
-                      <span>Live</span>
+                      <TbPlayerPlay aria-hidden="true" />
+                      <span>Try it</span>
+                      <span className="sr-only"> (opens in a new tab)</span>
                     </a>
+                  )}
+
+                  {project.code && (
+                    <ExternalLink href={project.code} icon={<FaGithub />}>
+                      Code
+                    </ExternalLink>
+                  )}
+
+                  {project.docs && (
+                    <ExternalLink href={project.docs} icon={<FaBookOpen />}>
+                      Docs
+                    </ExternalLink>
+                  )}
+
+                  {!project.live && !project.code && !project.docs && (
+                    <span className="project-private">
+                      Private repository
+                    </span>
                   )}
                 </div>
               </div>
             </article>
           ))}
         </div>
-
       </div>
     </section>
   );

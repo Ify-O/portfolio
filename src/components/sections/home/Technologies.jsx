@@ -28,6 +28,9 @@ import {
   SiGithub,
   SiGnubash,
   SiNetlify,
+  SiVercel,
+  SiSupabase,
+  SiDocker,
 } from "react-icons/si";
 
 import { TbAddressBook, TbDatabase, TbBriefcase, TbSend } from "react-icons/tb";
@@ -60,6 +63,9 @@ const ROWS = [
     reverse: true,
     tools: [
       { icon: <FaAws />, name: "AWS" },
+      { icon: <SiVercel />, name: "Vercel" },
+      { icon: <SiSupabase />, name: "Supabase" },
+      { icon: <SiDocker />, name: "Docker" },
       { icon: <SiReact />, name: "React" },
       { icon: <SiNodedotjs />, name: "Node.js" },
       { icon: <SiExpress />, name: "Express" },
@@ -78,13 +84,14 @@ const ROWS = [
   },
 ];
 
+// Each tool hangs on a thin thread and sways, at its own height.
 function ToolChip({ tool }) {
   return (
-    <li className="tool-chip">
-      <span className="tool-icon" aria-hidden="true">
-        {tool.icon}
+    <li className="tool-hang">
+      <span className="tool-swing">
+        <span className="tool-icon">{tool.icon}</span>
+        <span className="tool-name">{tool.name}</span>
       </span>
-      {tool.name}
     </li>
   );
 }

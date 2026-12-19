@@ -94,16 +94,7 @@ export default function Header() {
                 type="button"
                 onClick={() => goToSection("projects")}
               >
-                Projects
-              </button>
-            </li>
-
-            <li>
-              <button
-                type="button"
-                onClick={() => goToSection("certifications")}
-              >
-                Certifications
+                Work
               </button>
             </li>
 
