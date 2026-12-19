@@ -33,7 +33,7 @@ export default function Home() {
   }, [searchParams]);
 
   return (
-    <main>
+    <>
       <Hero />
 
       <AboutSection />
@@ -45,6 +45,6 @@ export default function Home() {
       <Certifications />
 
       <CTA />
-    </main>
+    </>
   );
 }

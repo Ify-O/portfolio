@@ -91,6 +91,8 @@ export default function Certifications() {
                   <img
                     src={certification.image}
                     alt={`${certification.title} certificate preview`}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
               )}

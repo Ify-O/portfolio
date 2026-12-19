@@ -8,7 +8,7 @@ export default function About() {
   };
 
   return (
-    <main className="about-page">
+    <div className="about-page">
       {/* ABOUT INTRO */}
       <section className="about-hero">
         <div className="about-container">
@@ -186,6 +186,6 @@ export default function About() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

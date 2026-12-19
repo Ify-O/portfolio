@@ -1,10 +1,28 @@
-import { useState } from "react";
-import { NavLink, useLocation } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { NavLink, useLocation, useNavigate } from "react-router-dom";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const location = useLocation();
+  const navigate = useNavigate();
+
+  // Close the menu with the Escape key
+  useEffect(() => {
+    if (!isMenuOpen) {
+      return undefined;
+    }
+
+    const onKeyDown = (event) => {
+      if (event.key === "Escape") {
+        setIsMenuOpen(false);
+      }
+    };
+
+    document.addEventListener("keydown", onKeyDown);
+
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [isMenuOpen]);
 
   const closeMenu = () => {
     setIsMenuOpen(false);
@@ -26,7 +44,8 @@ export default function Header() {
       return;
     }
 
-    window.location.href = `/#${sectionId}`;
+    // From another page: go home, and Home scrolls to the section.
+    navigate(`/?section=${sectionId}`);
   };
 
   return (
@@ -42,6 +61,7 @@ export default function Header() {
           onClick={() => setIsMenuOpen((prev) => !prev)}
           aria-label="Toggle navigation menu"
           aria-expanded={isMenuOpen}
+          aria-controls="site-menu"
         >
           <span className="menu-text">MENU</span>
 
@@ -52,7 +72,7 @@ export default function Header() {
       </div>
 
       {isMenuOpen && (
-        <nav className="navigation-menu">
+        <nav id="site-menu" className="navigation-menu" aria-label="Main">
           <ul className="nav-menu">
             <li>
               <NavLink to="/" onClick={closeMenu}>

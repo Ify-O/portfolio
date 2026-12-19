@@ -4,6 +4,24 @@ import cv from "../../../assets/Ifeoma_Osegbo_CV.pdf";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { MdOutlineEmail } from "react-icons/md";
 
+import TypedHeadline from "../../ui/TypedHeadline";
+
+// The headline types each of these after "I use AI to".
+// Edit, add or remove lines here; keep each one short.
+const HEADLINE_PHRASES = [
+  "automate the repetitive work.",
+  "integrate tools and workflows.",
+  "build agents that get things done.",
+  "connect CRMs to the rest of the business.",
+  "make paid media smarter.",
+  "build and scale in the cloud.",
+];
+
+const HEADLINE_SCREEN_READER_TEXT =
+  "I use AI to automate repetitive work, integrate tools and workflows, build agents, connect CRMs to the rest of the business, make paid media smarter, and build and scale in the cloud.";
+
+const ROLES = ["AI & Automation", "Paid Media", "Cloud"];
+
 export default function Hero() {
   return (
     <section className="hero">
@@ -18,15 +36,22 @@ export default function Hero() {
             Osegbo
           </h1>
 
-          <h2 className="hero-headline">
-            Building secure and scalable cloud solutions and modern software
-            solutions.
-          </h2>
+          <ul className="hero-roles" aria-label="What I work on">
+            {ROLES.map((role) => (
+              <li key={role}>{role}</li>
+            ))}
+          </ul>
+
+          <TypedHeadline
+            lead="I use AI to"
+            phrases={HEADLINE_PHRASES}
+            srText={HEADLINE_SCREEN_READER_TEXT}
+          />
 
           <p className="hero-description">
-            I combine cloud technology, software development, and business
-            thinking to help businesses build practical, reliable, and scalable
-            digital solutions.
+            I bring together marketing, communication and technology. Whether
+            it is a paid media campaign, a CRM or a custom app, I look for
+            where AI can help a business automate, integrate and scale.
           </p>
 
           <div className="hero-buttons">
@@ -75,7 +100,7 @@ export default function Hero() {
             <div className="hero-circle"></div>
 
             <div className="hero-image-card">
-              <img src={profile} alt="Ifeoma Osegbo" />
+              <img src={profile} alt="Ifeoma Osegbo" width="1006" height="1310" fetchpriority="high" />
             </div>
           </div>
         </div>

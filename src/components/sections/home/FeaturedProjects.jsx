@@ -23,7 +23,7 @@ import {
 } from "react-icons/si";
 
 import awsProject from "../../../assets/aws-three-tier.png";
-import investIQ from "../../../assets/InvestIQ.png";
+import investIQ from "../../../assets/InvestIQ.jpg";
 import chatApp from "../../../assets/chat-app.png";
 
 const projects = [
@@ -147,6 +147,8 @@ export default function FeaturedProjects() {
                 <img
                   src={project.image}
                   alt={`${project.title} project preview`}
+                  loading="lazy"
+                  decoding="async"
                 />
 
                 {project.status === "in-progress" && (
@@ -233,18 +235,6 @@ export default function FeaturedProjects() {
           ))}
         </div>
 
-        {/* VIEW MORE PROJECTS */}
-        <div className="projects-footer">
-          <a
-            href="https://github.com/Ify-O"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="view-all-btn"
-          >
-            View More Projects
-            <span>→</span>
-          </a>
-        </div>
       </div>
     </section>
   );
