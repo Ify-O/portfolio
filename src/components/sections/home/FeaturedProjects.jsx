@@ -1,14 +1,7 @@
 import { FaGithub, FaBookOpen } from "react-icons/fa";
-import { TbPlayerPlay, TbMessages, TbShieldLock, TbBuildingStore } from "react-icons/tb";
+import { TbPlayerPlay } from "react-icons/tb";
 
 import { PROJECTS } from "../../../data/profile";
-
-// Typographic covers for projects without a screenshot yet
-const COVER_ICONS = {
-  inbox: <TbMessages />,
-  shield: <TbShieldLock />,
-  store: <TbBuildingStore />,
-};
 
 function ProjectCover({ project }) {
   if (project.image) {
@@ -25,9 +18,14 @@ function ProjectCover({ project }) {
   }
 
   return (
-    <div className="project-image project-cover" aria-hidden="true">
-      <span className="cover-icon">{COVER_ICONS[project.cover]}</span>
-      <span className="cover-title">{project.title}</span>
+    <div className="project-image project-cover">
+      <img
+        className="cover-logo"
+        src={project.logo}
+        alt={`${project.title} logo`}
+        loading="lazy"
+        decoding="async"
+      />
     </div>
   );
 }

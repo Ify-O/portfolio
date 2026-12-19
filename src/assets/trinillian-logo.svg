@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Trinillian">
+  <rect width="48" height="48" rx="14" fill="#3B2559"/>
+  <!-- three dots: the three pillars of Trinillian -->
+  <circle cx="14.5" cy="11.5" r="2.7" fill="#E4572E"/>
+  <circle cx="24" cy="8.6" r="2.7" fill="#F4B942"/>
+  <circle cx="33.5" cy="11.5" r="2.7" fill="#7BC49A"/>
+  <!-- the T: an open, welcoming arch with a curl at the foot -->
+  <path d="M10.5 20.5 Q24 13 37.5 20.5" fill="none" stroke="#FBF6EE" stroke-width="5" stroke-linecap="round"/>
+  <path d="M24 17.4 V30.5 Q24 37.6 31.2 36.4" fill="none" stroke="#FBF6EE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

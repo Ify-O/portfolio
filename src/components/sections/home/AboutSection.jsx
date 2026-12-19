@@ -8,7 +8,10 @@ import {
   TbCloud,
   TbTrendingUp,
   TbExternalLink,
+  TbShieldCheck,
 } from "react-icons/tb";
+import { FaAws } from "react-icons/fa";
+import { SiGoogle, SiDatacamp } from "react-icons/si";
 
 import {
   BIO,
@@ -27,6 +30,17 @@ const ICONS = {
   web: <TbWorldWww />,
   cloud: <TbCloud />,
   growth: <TbTrendingUp />,
+  shield: <TbShieldCheck />,
+};
+
+// One logo tile per issuer, so every certificate card looks the same
+const BADGES = {
+  google: { icon: <SiGoogle />, label: "Google" },
+  aws: { icon: <FaAws />, label: "AWS" },
+  datacamp: { icon: <SiDatacamp />, label: "DataCamp" },
+  migracode: { text: "{ MigraCode }", label: "MigraCode Barcelona" },
+  mckinsey: { text: "McKinsey.org", label: "McKinsey" },
+  alx: { text: "ALX", label: "ALX Africa" },
 };
 
 const TABS = [
@@ -83,16 +97,11 @@ function CertificationsPanel() {
     <div className="tab-grid cert-grid">
       {CERTIFICATIONS.map((cert, index) => (
         <article className="cert-box" key={cert.title} style={{ "--n": index }}>
-          {cert.image && (
-            <div className="cert-thumb">
-              <img
-                src={cert.image}
-                alt={`${cert.title} certificate`}
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-          )}
+          <div className={`cert-badge badge-${cert.badge}`} aria-hidden="true">
+            {BADGES[cert.badge]?.icon ?? (
+              <span className="badge-text">{BADGES[cert.badge]?.text}</span>
+            )}
+          </div>
           <span className="cert-year">{cert.year}</span>
           <h3>{cert.title}</h3>
           <p>{cert.issuer}</p>

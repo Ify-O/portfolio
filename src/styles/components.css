@@ -3981,3 +3981,377 @@ h3,
     --thread: 0px;
   }
 }
+
+/* ==========================================================
+   ROUND 3: calmer buttons, deeper colour, logo tiles
+========================================================== */
+
+/* ---------- Pause control: hidden, but still reachable by keyboard ---------- */
+
+.typed-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.typed-toggle:focus-visible {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0.75rem 0 0;
+  padding: 0.3rem 0.8rem;
+  overflow: visible;
+  clip-path: none;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+}
+
+/* ---------- Buttons: solid pills, no colour flood on hover ---------- */
+
+.btn,
+.btn:hover,
+.btn:focus-visible {
+  --btn-shadow: none;
+  box-shadow: none;
+  background-image: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: auto;
+  min-height: 0;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.2px;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary,
+.btn-primary:focus-visible {
+  --btn-bg: var(--color-accent);
+  --btn-fg: var(--color-on-accent);
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  border: 1.5px solid var(--color-accent);
+}
+
+.btn-primary:hover {
+  --btn-bg: var(--color-deep);
+  background-color: var(--color-deep);
+  border-color: var(--color-deep);
+  color: #fff;
+}
+
+.btn-outline,
+.btn-outline:focus-visible {
+  --btn-bg: transparent;
+  --btn-fg: var(--color-primary);
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+}
+
+.btn-outline:hover {
+  --btn-bg: var(--color-peach);
+  background-color: var(--color-peach);
+  border-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.btn-primary::after {
+  content: "→";
+  transition: transform 0.25s ease;
+}
+
+.btn-primary:hover::after {
+  transform: translateX(3px);
+}
+
+/* ---------- Deep shape behind the photo ---------- */
+
+.hero-image-frame {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero-image-frame::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 112%;
+  aspect-ratio: 1;
+  left: 38%;
+  top: 60%;
+  translate: -50% -50%;
+  background: var(--color-deep);
+  border-radius: 58% 42% 48% 52% / 46% 54% 46% 54%;
+  animation: blob 14s ease-in-out infinite alternate;
+}
+
+.hero-image-frame::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 26%;
+  aspect-ratio: 1;
+  right: 2%;
+  top: 6%;
+  background: var(--color-accent);
+  border-radius: 50%;
+  opacity: 0.9;
+  animation: floatY 7s ease-in-out infinite;
+}
+
+@keyframes blob {
+  from {
+    border-radius: 58% 42% 48% 52% / 46% 54% 46% 54%;
+    rotate: 0deg;
+  }
+  to {
+    border-radius: 42% 58% 55% 45% / 55% 45% 55% 45%;
+    rotate: 12deg;
+  }
+}
+
+.hero-image-card {
+  background: var(--color-peach);
+}
+
+/* ---------- More colour here and there ---------- */
+
+.typed-text {
+  color: var(--color-accent);
+}
+
+.hero-roles li:nth-child(2) {
+  color: var(--color-deep);
+}
+
+.proof-point {
+  padding: 1rem 1.1rem;
+  border-left: 3px solid var(--color-accent);
+  border-radius: 0 6px 6px 0;
+  background: var(--color-peach);
+}
+
+.proof-point:nth-child(even) {
+  border-left-color: var(--color-deep);
+  background: rgba(var(--color-deep-rgb), 0.08);
+}
+
+.proof-points {
+  border-top: none;
+}
+
+.mission {
+  background: rgba(var(--color-deep-rgb), 0.07);
+  border-left-color: var(--color-deep);
+}
+
+.mission-label {
+  color: var(--color-deep);
+}
+
+.skill-list li:nth-child(3n + 1) {
+  background: var(--color-peach);
+  border-color: transparent;
+}
+
+.skill-list li:nth-child(3n + 2) {
+  background: rgba(var(--color-deep-rgb), 0.08);
+  border-color: transparent;
+}
+
+.tab-active {
+  background: var(--color-deep);
+  border-color: var(--color-deep);
+  color: #fff;
+}
+
+.expertise-box:nth-child(even) .expertise-icon {
+  color: var(--color-deep);
+}
+
+.expertise-core {
+  background: var(--color-peach);
+}
+
+.tool-hang:nth-child(even) .tool-icon {
+  color: var(--color-deep);
+}
+
+.story-result {
+  background: rgba(var(--color-deep-rgb), 0.07);
+  border-left-color: var(--color-deep);
+}
+
+.story-result dt {
+  color: var(--color-deep);
+}
+
+/* Contact on deep pine */
+
+.cta {
+  background: var(--color-deep);
+  padding: 5rem 0;
+}
+
+.cta .section-label,
+.cta h2,
+.cta .cta-description {
+  color: #fff;
+}
+
+.cta .section-label::before {
+  background: var(--color-peach);
+}
+
+.cta .cta-description {
+  opacity: 0.88;
+}
+
+.cta .contact-icons a {
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #fff;
+}
+
+.cta .contact-icons a:hover,
+.cta .contact-icons a:focus-visible {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #fff;
+}
+
+/* ---------- Certificates: one logo tile per issuer ---------- */
+
+.cert-badge {
+  height: 96px;
+  margin: -1.25rem -1.25rem 1rem;
+  border-radius: 6px 6px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.6rem;
+}
+
+.badge-text {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.badge-google {
+  background: #fff;
+  color: #4285f4;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.badge-aws {
+  background: #232f3e;
+  color: #ff9900;
+}
+
+.badge-datacamp {
+  background: #05192d;
+  color: #03ef62;
+}
+
+.badge-migracode {
+  background: #15d4be;
+  color: #0b2b33;
+}
+
+.badge-mckinsey {
+  background: #2251ff;
+  color: #fff;
+}
+
+.badge-mckinsey .badge-text {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: 1.4rem;
+}
+
+.badge-alx {
+  background: #0b0b2b;
+  color: #fff;
+}
+
+/* ---------- Project logos ---------- */
+
+.project-cover {
+  background:
+    radial-gradient(circle at 80% 20%, rgba(var(--color-deep-rgb), 0.14), transparent 55%),
+    var(--color-peach);
+}
+
+.cover-logo {
+  width: 42%;
+  max-width: 150px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.12));
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover .cover-logo {
+  transform: scale(1.06) rotate(-3deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-image-frame::before,
+  .hero-image-frame::after {
+    animation: none;
+  }
+
+  .btn:hover,
+  .project-card:hover .cover-logo {
+    transform: none;
+  }
+}
+
+/* Fixes: logos not cropped; contact content sits directly on deep pine */
+.project-image img.cover-logo {
+  width: 42%;
+  max-width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+.cta .cta-content,
+.cta .cta-simple {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+@media (max-width: 600px) {
+  .hero-buttons {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  .hero-buttons .btn {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+  }
+}

@@ -7,91 +7,96 @@
 import mastersDiploma from "../assets/masters-eu-business-school.jpg";
 import ucamDiploma from "../assets/ucam-certification.jpg";
 import webDevCertificate from "../assets/WebDev_Ifeoma_Completion.png";
-import awsRestartCertificate from "../assets/migracode-aws-cloud-computing.png";
-import awsGraduateBadge from "../assets/aws-cloud-graduate.png";
-import awsPractitionerBadge from "../assets/aws-cloud-practitioner.png";
-import mckinseyBadge from "../assets/mckinsey-forward-program.png";
 
 import awsProjectImage from "../assets/aws-three-tier.png";
 import investIqImage from "../assets/InvestIQ.jpg";
 import chatAppImage from "../assets/chat-app.png";
+import kiakiaLogo from "../assets/kiakia-logo.svg";
+import trinillianLogo from "../assets/trinillian-logo.svg";
+import wholesaleImage from "../assets/wholesale-hub.jpg";
 
 // ---------- Hero ----------
 
-export const HEADLINE_LEAD = "I help teams turn ideas into";
+export const HEADLINE_LEAD = "I help teams";
 
 export const HEADLINE_PHRASES = [
-  "AI agents that do real work.",
-  "automated workflows.",
-  "paid media with clean tracking.",
-  "connected CRMs and tools.",
-  "landing pages built for campaigns.",
-  "products that scale in the cloud.",
+  "integrate AI into their daily workflows.",
+  "build AI agents that take work off their plate.",
+  "turn their data into clear decisions.",
+  "automate the busywork between their tools.",
+  "grow revenue with smarter paid media.",
+  "launch fast, secure landing pages.",
+  "scale with confidence in the cloud.",
 ];
 
 export const HEADLINE_SCREEN_READER_TEXT =
-  "I help teams turn ideas into AI agents that do real work, automated workflows, paid media with clean tracking, connected CRMs and tools, landing pages built for campaigns, and products that scale in the cloud.";
+  "I help teams integrate AI into their daily workflows, build AI agents that take work off their plate, turn their data into clear decisions, automate the busywork between their tools, grow revenue with smarter paid media, launch fast, secure landing pages, and scale with confidence in the cloud.";
 
 export const ROLES = ["AI & Automation", "Paid Media", "Web & Cloud"];
 
 export const PROOF_POINTS = [
   { value: "8+ yrs", label: "Sales, business development and client relationships" },
-  { value: "Google Ads", label: "Search Certified, managing high-value accounts" },
-  { value: "AWS", label: "Certified Cloud Practitioner" },
+  { value: "2+ yrs", label: "Paid media across Google, Meta and TikTok" },
+  { value: "AWS", label: "Certified Cloud Practitioner and trained software developer" },
   { value: "Master's", label: "in Management, Magna Cum Laude" },
 ];
 
 // ---------- About ----------
 
 export const BIO =
-  "I'm a High-Value Account Manager in Google Ads, working with clients across the UK and Ireland, with 8+ years in sales, business development and client relationships. Before that, I founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue. I bring AI, cloud and web development skills to everything I do.";
+  "I work where AI, paid media and technology meet. Today I manage high-value Google Ads accounts across the UK and Ireland. Before that, I founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue. I build with Claude and Gemini, write software and deploy to the cloud, so I can take an idea from strategy to a working tool.";
 
 export const MISSION =
-  "Put AI to work where it saves a team time and wins them customers: in their campaigns, their CRM and their website.";
+  "Put AI to work where it saves teams time and wins them customers: in their campaigns, their CRM and their website. Always responsibly, with data protected, decisions explainable and a human in the loop where it matters.";
 
 export const TOP_SKILLS = [
-  "AI automation",
-  "Claude & Gemini",
-  "Google Ads",
-  "Meta & TikTok ads",
+  "AI agents & automation",
+  "Claude AI",
+  "Gemini",
+  "Paid media",
   "Strategic account management",
-  "Upselling & revenue growth",
-  "Lead generation",
-  "Customer retention",
-  "CRM & pipeline management",
-  "Negotiation",
-  "Supplier management",
+  "Revenue growth & upselling",
+  "CRM & integrations",
+  "Data analysis",
+  "Software development",
   "Web development",
   "AWS cloud",
-  "Python & SQL",
+  "Responsible AI & data privacy",
+  "Business development",
+  "Negotiation",
 ];
 
 export const EXPERTISE = [
   {
     icon: "sparkles",
-    title: "AI & Automation",
+    title: "AI Agents & Automation",
     core: true,
-    text: "Agents and automations built with Claude and Gemini that take repetitive work off a team's plate.",
+    text: "I design and build AI agents and automations with Claude and Gemini that take repetitive work off a team's plate. Kiakia, my customer inbox, connects to Claude through MCP so an assistant can draft replies for a person to approve.",
   },
   {
     icon: "chart",
-    title: "Paid Media",
-    text: "Google Ads account growth and paid social on Meta and TikTok, with AI speeding up research, copy and reporting.",
+    title: "AI in Paid Media",
+    text: "High-value Google Ads accounts and paid social on Meta and TikTok, with AI speeding up research, ad copy, testing and reporting.",
   },
   {
     icon: "plug",
-    title: "CRM & Integrations",
-    text: "Sales pipelines connected to forms, inboxes and ad platforms, so leads flow without manual copying.",
+    title: "CRM, Data & Integrations",
+    text: "CRMs, forms and ad platforms connected, and AI used to turn account and campaign data into clear next steps.",
   },
   {
     icon: "web",
-    title: "Landing Pages & Web",
-    text: "Fast, accessible websites and landing pages, built with AI assistance in React and Node.",
+    title: "Landing Pages & Web Apps",
+    text: "Fast, secure and accessible sites and apps, built with AI assistance in React, Node and Python.",
   },
   {
     icon: "cloud",
-    title: "Cloud & Hosting",
-    text: "Deploying and running projects on AWS, Vercel, Supabase and Docker.",
+    title: "Cloud & Deployment",
+    text: "AWS certified. Deploying on AWS, Vercel, Supabase and Docker, built to scale from day one.",
+  },
+  {
+    icon: "shield",
+    title: "Responsible AI",
+    text: "Privacy by design, encrypted customer data, clear consent and human review for the decisions that matter.",
   },
   {
     icon: "growth",
@@ -161,63 +166,69 @@ export const EXPERIENCE = [
 export const CERTIFICATIONS = [
   {
     title: "Google Ads Search Certification",
+    badge: "google",
     issuer: "Google",
     year: "2026",
     link: "https://skillshop.credential.net/e2ced142-1eaf-42f0-886d-f4cb11dfadb3",
   },
   {
     title: "Foundations of AI-Powered Search Ads for Strategists",
+    badge: "google",
     issuer: "Google",
     year: "2026",
     link: "https://skillshop.credential.net/0b3835bf-5a77-4a7b-8a7c-90187a12b8dd",
   },
   {
     title: "Create and Convert Demand with Demand Gen",
+    badge: "google",
     issuer: "Google",
     year: "2026",
     link: "https://skillshop.credential.net/90441db1-b6ba-4697-a97a-ac354d2e2723",
   },
   {
     title: "AWS Certified Cloud Practitioner",
+    badge: "aws",
     issuer: "Amazon Web Services",
     year: "2025",
-    image: awsPractitionerBadge,
     link: "https://www.credly.com/badges/62fc133e-f29f-4f61-bf04-feb147869f3e/public_url",
   },
   {
     title: "AWS re/Start Graduate",
+    badge: "aws",
     issuer: "Amazon Web Services",
     year: "2025",
-    image: awsGraduateBadge,
     link: "https://www.credly.com/badges/74611a27-e9e2-4586-95fe-6d1c8b051c19/public_url",
   },
   {
     title: "AWS re/Start Cloud Computing Bootcamp",
+    badge: "migracode",
     issuer: "MigraCode Barcelona",
     year: "2024 to 2025",
-    image: awsRestartCertificate,
   },
   {
     title: "Introduction to Python",
+    badge: "datacamp",
     issuer: "DataCamp",
     year: "2026",
     link: "https://www.datacamp.com/completed/statement-of-accomplishment/course/98e86910517914877aba3815483a2515559e15ce",
   },
   {
     title: "Google Workspace: Sheets, Parts 1 to 3",
+    badge: "google",
     issuer: "Google",
     year: "2025",
     link: "https://edu.exceedlms.com/student/award/bd9gXVChNKbUWRDR3Zp6id5f",
   },
   {
     title: "Forward Program: Digital Transformation, Leadership, Problem Solving",
+    badge: "mckinsey",
     issuer: "McKinsey & Company",
     year: "Completed",
-    image: mckinseyBadge,
     link: "https://www.credly.com/badges/e5e5bdec-2d63-4d49-86aa-668536eacc94/linked_in_profile",
   },
   {
     title: "AI Augmented Professional Development Skills (AICE)",
+    badge: "alx",
     issuer: "ALX Africa",
     year: "Completed",
   },
@@ -264,7 +275,7 @@ export const PROJECTS = [
   {
     title: "Kiakia",
     category: "AI agent · Product",
-    cover: "inbox",
+    logo: kiakiaLogo,
     featured: true,
     problem:
       "Small businesses that sell through chat lose customers when replies are slow and messages are scattered across apps.",
@@ -272,13 +283,13 @@ export const PROJECTS = [
       "Designed and built, with Claude, one inbox for every channel. It ranks who is waiting longest, turns voice notes into text, sends payment links, and connects to Claude so an assistant can draft replies for the owner to approve.",
     result:
       "A working product with a demo mode across six platforms, customer privacy controls, and export of opted-in customers to Google Ads.",
-    tags: ["AI agent", "Claude", "Python", "React", "CRM"],
+    tags: ["AI agent", "Claude", "MCP", "Python", "FastAPI", "PostgreSQL", "React"],
     code: "https://github.com/Ify-O/kiakia",
   },
   {
     title: "Trinillian Digital website",
     category: "Business website · Security",
-    cover: "shield",
+    logo: trinillianLogo,
     featured: true,
     problem:
       "A digital agency needed a site that takes bookings and enquiries without putting client data at risk.",
@@ -291,7 +302,7 @@ export const PROJECTS = [
   {
     title: "Wholesale Accessories Hub",
     category: "Business website",
-    cover: "store",
+    image: wholesaleImage,
     featured: true,
     problem:
       "Retailers needed an easy way to discover a wholesale range and get in touch.",

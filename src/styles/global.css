@@ -16,7 +16,10 @@
   --color-primary: #1C1C1C;      /* ink: headings and main text */
   --color-primary-rgb: 28, 28, 28;
   --color-secondary: #FFFDF9;    /* cream page */
-  --color-sand: #F6F1EA;         /* alternate sections */
+  --color-sand: #F6F1EA;
+  --color-deep: #14463F;         /* deep pine: second, deeper colour */
+  --color-deep-rgb: 20, 70, 63;
+  --color-peach: #F6E1D3;        /* soft orange tint for highlights */         /* alternate sections */
   --color-surface: #FFFFFF;      /* cards */
   --color-soft: #F1EADF;         /* tags, photo background */
   --color-soft-hover: #E7DDCE;

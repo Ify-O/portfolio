@@ -26,13 +26,13 @@ export default function CTA() {
     <section id="contact" className="cta">
       <div className="container-custom">
         <div className="cta-content cta-simple" data-reveal>
-          <p className="section-label">LET'S WORK TOGETHER</p>
+          <p className="section-label">LET'S CONNECT</p>
 
-          <h2>Have a campaign, a workflow or a site in mind?</h2>
+          <h2>Let's build what's next.</h2>
 
           <p className="cta-description">
-            I take on freelance work in paid media, AI automation and web, and
-            I'm open to roles where marketing and technology meet.
+            Open to roles where AI, paid media and technology meet, and to
+            freelance projects in AI automation, paid media and web.
           </p>
 
           <ul className="contact-icons">
