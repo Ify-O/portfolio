@@ -30,7 +30,7 @@ const projects = [
   {
     title: "AWS Three-Tier Web Architecture",
 
-    stage: "Presentation Tier — Part 1",
+    stage: "Presentation Tier · Part 1",
 
     image: awsProject,
 
@@ -58,7 +58,7 @@ const projects = [
   {
     title: "Investment IQ",
 
-    stage: "MVP — Completed",
+    stage: "MVP · Completed",
 
     image: investIQ,
 
@@ -86,7 +86,7 @@ const projects = [
   {
     title: "Real-Time Chat Application",
 
-    stage: "REST API & HTTP Polling — Completed",
+    stage: "REST API & HTTP Polling · Completed",
 
     image: chatApp,
 
@@ -120,21 +120,23 @@ export default function FeaturedProjects() {
     <section id="projects" className="featured-projects">
       <div className="container-custom">
         {/* HEADING */}
-        <div className="projects-heading">
+        <div className="projects-heading" data-reveal>
           <p className="section-label">FEATURED PROJECTS</p>
 
-          <h2>Some Projects I've Built so Far</h2>
+          <h2>Selected work</h2>
 
           <p className="section-description">
-            A selection of cloud, software, and technology projects that
-            demonstrate how I apply technical skills to practical problems.
+            Things I have designed and built across web, cloud and software,
+            each one solving a real problem.
           </p>
         </div>
 
         {/* PROJECT CARDS */}
         <div className="projects-grid">
-          {projects.map((project) => (
+          {projects.map((project, index) => (
             <article
+              data-reveal
+              style={{ "--delay": `${index * 120}ms` }}
               className={`project-card ${
                 project.status === "in-progress"
                   ? "project-in-progress"

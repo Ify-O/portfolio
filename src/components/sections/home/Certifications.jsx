@@ -71,21 +71,25 @@ export default function Certifications() {
   return (
     <section id="certifications" className="certifications-section">
       <div className="container-custom">
-        <div className="certifications-heading">
-          <p className="section-label">CERTIFICATIONS & LEARNING</p>
+        <div className="certifications-heading" data-reveal>
+          <p className="section-label">EDUCATION & CERTIFICATIONS</p>
 
-          <h2>Credentials & Continuous Learning</h2>
+          <h2>Qualified across business and technology</h2>
 
           <p className="section-description">
-            Academic qualifications, professional programmes, and technical
-            certifications supporting my journey across business, cloud
-            computing, and software development.
+            A Master's in Business Management, AWS certifications and formal
+            training in software development.
           </p>
         </div>
 
         <div className="certifications-grid">
-          {certifications.map((certification) => (
-            <article className="certification-card" key={certification.title}>
+          {certifications.map((certification, index) => (
+            <article
+              className="certification-card"
+              key={certification.title}
+              data-reveal
+              style={{ "--delay": `${(index % 4) * 90}ms` }}
+            >
               {certification.image && (
                 <div className="certification-thumbnail">
                   <img

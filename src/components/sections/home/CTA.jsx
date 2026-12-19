@@ -1,72 +1,56 @@
-import {
-  FaEnvelope,
-  FaMapMarkerAlt,
-  FaLinkedin,
-  FaGithub,
-} from "react-icons/fa";
+import { FaLinkedinIn, FaGithub } from "react-icons/fa";
+import { MdOutlineEmail } from "react-icons/md";
+
+const LINKS = [
+  {
+    label: "Email me",
+    href: "mailto:osegboifeoma3@gmail.com",
+    icon: <MdOutlineEmail />,
+  },
+  {
+    label: "LinkedIn (opens in a new tab)",
+    href: "https://www.linkedin.com/in/ifeoma-osegbo/",
+    icon: <FaLinkedinIn />,
+    external: true,
+  },
+  {
+    label: "GitHub (opens in a new tab)",
+    href: "https://github.com/Ify-O",
+    icon: <FaGithub />,
+    external: true,
+  },
+];
 
 export default function CTA() {
   return (
     <section id="contact" className="cta">
       <div className="container-custom">
-        <div className="cta-content">
-          <div className="cta-left">
-            <p className="section-label">LET'S CONNECT</p>
+        <div className="cta-content cta-simple" data-reveal>
+          <p className="section-label">LET'S WORK TOGETHER</p>
 
-            <h2>Let's Build Something Meaningful</h2>
+          <h2>Have a campaign, a workflow or a site in mind?</h2>
 
-            <p className="cta-description">
-              Open to opportunities where business, technology, cloud, and
-              AI come together. I bring business insight, technical skills, and
-              a practical, solution-focused approach to creating value.
-            </p>
-          </div>
+          <p className="cta-description">
+            I take on freelance work in paid media, AI automation and web, and
+            I'm open to roles where marketing and technology meet.
+          </p>
 
-          <div className="cta-divider"></div>
-
-          <div className="cta-right">
-            <div className="contact-item">
-              <FaEnvelope className="contact-icon" />
-
-              <a href="mailto:osegboifeoma3@gmail.com">
-                osegboifeoma3@gmail.com
-              </a>
-            </div>
-
-            <div className="contact-item">
-              <FaMapMarkerAlt className="contact-icon" />
-
-              <span>Barcelona, Spain</span>
-            </div>
-
-            <div className="contact-item">
-              <FaLinkedin className="contact-icon" />
-
-              <a
-                href="https://www.linkedin.com/in/ifeoma-osegbo/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                linkedin.com/in/ifeoma-osegbo
-              </a>
-            </div>
-
-            <div className="contact-item">
-              <FaGithub className="contact-icon" />
-
-              <a
-                href="https://github.com/Ify-O"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                github.com/Ify-O
-              </a>
-            </div>
-          </div>
-
-          <div className="cta-dots"></div>
-
-          <div className="cta-circle"></div>
+          <ul className="contact-icons">
+            {LINKS.map((link) => (
+              <li key={link.href}>
+                <a
+                  href={link.href}
+                  aria-label={link.label}
+                  title={link.label.replace(" (opens in a new tab)", "")}
+                  {...(link.external
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
+                >
+                  {link.icon}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

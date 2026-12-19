@@ -11,26 +11,25 @@ export default function About() {
     <div className="about-page">
       {/* ABOUT INTRO */}
       <section className="about-hero">
-        <div className="about-container">
+        <div className="about-container" data-reveal>
           <p className="section-label">ABOUT ME</p>
 
           <h1>
-            Curious by nature. <br />
-            Driven to build, solve, and grow.
+            Business-minded. <br />
+            Technically fluent.
           </h1>
 
           <p className="about-intro">
-            I have always been curious about the world around me. From a young
-            age, I found joy in reading, learning, and discovering new
-            information. That curiosity continues to shape how I approach
-            personal and professional growth.
+            I started in business, moved into technology, and now work where
+            the two meet: paid media and AI. This is how I got here, and what
+            that means for the people I work with.
           </p>
         </div>
       </section>
 
       {/* MY JOURNEY */}
       <section className="about-story">
-        <div className="about-container">
+        <div className="about-container" data-reveal>
           <h2>My Journey</h2>
 
           <p>
@@ -64,7 +63,7 @@ export default function About() {
 
       {/* BUSINESS TO TECHNOLOGY */}
       <section className="about-transition">
-        <div className="about-container">
+        <div className="about-container" data-reveal>
           <h2>From Business to Technology</h2>
 
           <p>
@@ -76,34 +75,33 @@ export default function About() {
           <p>
             I soon realised that understanding business growth also meant
             understanding the technology driving it. This led me into cloud
-            computing, software development, and artificial intelligence. I have
-            continued developing my skills in AWS, web development, cloud
-            technologies, and AI.
+            computing, software development, and artificial intelligence. I
+            earned the AWS Certified Cloud Practitioner and completed a full
+            web and software development programme.
           </p>
 
           <p>
-            My learning has been hands-on. I have built projects across cloud
-            infrastructure, AWS services, web development, and full-stack
-            applications, using each project to understand how technology can
-            solve practical problems.
+            I learned by building: cloud infrastructure on AWS, web
+            applications and full-stack projects, each one aimed at a practical
+            problem.
           </p>
 
           <p>
-            Today, I am particularly interested in the space where business and
-            technology meet. I believe technology, cloud, and AI can help
-            businesses, especially small and growing businesses, become more
-            efficient, scalable, and sustainable.
+            Then AI changed how I work. With tools like Claude and Gemini I
+            build faster, automate the repetitive parts of a job and connect
+            systems that used to need manual work. AI is now the thread that
+            runs through everything I do.
           </p>
         </div>
       </section>
 
       {/* VALUES */}
       <section className="about-values">
-        <div className="about-container">
+        <div className="about-container" data-reveal>
           <h2>What I Bring</h2>
 
           <div className="values-grid">
-            <article className="value-card">
+            <article className="value-card" data-reveal>
               <h3>Curiosity</h3>
               <p>
                 I enjoy learning, asking questions, and continuously expanding
@@ -111,7 +109,7 @@ export default function About() {
               </p>
             </article>
 
-            <article className="value-card">
+            <article className="value-card" data-reveal>
               <h3>Solution-focused</h3>
               <p>
                 When I encounter a problem, my first instinct is to ask, "How do
@@ -119,7 +117,7 @@ export default function About() {
               </p>
             </article>
 
-            <article className="value-card">
+            <article className="value-card" data-reveal>
               <h3>Integrity</h3>
               <p>
                 I was raised to believe that there is value and integrity in
@@ -127,7 +125,7 @@ export default function About() {
               </p>
             </article>
 
-            <article className="value-card">
+            <article className="value-card" data-reveal>
               <h3>Reliability</h3>
               <p>
                 I take responsibility for what I commit to and value being
@@ -140,37 +138,35 @@ export default function About() {
 
       {/* FUTURE */}
       <section className="about-future">
-        <div className="about-container">
-          <h2>Where I'm Going</h2>
+        <div className="about-container" data-reveal>
+          <h2>What I Do Now</h2>
 
           <p>
-            I’m looking for an opportunity where I can bring together my
-            communication, business, and technical skills to contribute
-            meaningfully to a team. I want to work with a company whose values
-            align with mine—one where I can help solve problems, build better
-            solutions, support business growth, and continue learning.
+            I work in paid media and client account management. I use Google
+            Ads day to day and I am growing my measurement skills in GA4 and
+            Tag Manager. My communication
+            background helps me turn client goals into clear plans and clear
+            reporting.
           </p>
 
           <p>
-            I'm especially drawn to opportunities at the intersection of
-            business and technology, where I can use what I've learned while
-            continuing to grow and explore how technology can shape what comes
-            next.
+            Around that, I use AI to automate reporting and admin, connect
+            CRMs and marketing tools, and build the landing pages and web apps
+            a campaign needs, hosted in the cloud. I take on freelance work in
+            these areas and I'm open to roles where marketing and technology
+            meet.
           </p>
 
           {/* PROJECT LINK */}
           <div className="about-project-link">
-            <p>
-              Curious about what I have been building and learning along the
-              way?
-            </p>
+            <p>Want to see the work?</p>
 
             <button
               type="button"
               onClick={goToProjects}
               className="view-projects-btn"
             >
-              See My Projects →
+              See my work →
             </button>
           </div>
 

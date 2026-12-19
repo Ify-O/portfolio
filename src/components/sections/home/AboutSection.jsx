@@ -1,86 +1,79 @@
 import { Link } from "react-router-dom";
-import { FaCode, FaCloud, FaBrain, FaLightbulb } from "react-icons/fa";
+import { TbSparkles, TbChartBar, TbPlugConnected, TbWorldWww } from "react-icons/tb";
+
+// AI is the core; the other three are where it gets applied.
+const PILLARS = [
+  {
+    icon: <TbSparkles />,
+    title: "AI & Automation",
+    tag: "The core",
+    text: "Claude, Gemini and custom agents that take over repetitive work, connect tools and speed up delivery.",
+  },
+  {
+    icon: <TbChartBar />,
+    title: "Paid Media",
+    text: "Google Ads campaigns and client account management, with measurement through GA4 and Tag Manager.",
+  },
+  {
+    icon: <TbPlugConnected />,
+    title: "CRM & Integrations",
+    text: "Sales CRMs, forms and marketing tools connected, so leads and data move without manual copying.",
+  },
+  {
+    icon: <TbWorldWww />,
+    title: "Web & Cloud",
+    text: "Websites, landing pages and web apps, built to last and hosted on AWS.",
+  },
+];
 
 export default function AboutSection() {
   return (
     <section id="about" className="about-section">
       <div className="about-container">
-        <div className="about-left">
+        <div className="about-left" data-reveal>
           <p className="section-label">ABOUT ME</p>
 
           <h2 className="about-title">
-            Curious. Driven.
+            AI at the core.
             <br />
-            Always Learning.
+            Marketing and code around it.
           </h2>
 
           <p className="about-description">
-            With a background in business management, software development, and
-            AWS cloud computing, I combine business insight with technical
-            skills to solve real-world challenges. I'm passionate about building
-            practical digital solutions that improve efficiency, support growth,
-            and help businesses scale.
+            I'm a paid media professional with a technical edge. I founded and
+            ran a B2B wholesale business, hold a Master's in Business
+            Management, and trained in software development and AWS cloud.
+          </p>
+
+          <p className="about-description">
+            Today I bring those together. I work on paid media and client
+            accounts, and I use AI to automate, integrate and build what
+            campaigns and businesses need to grow.
           </p>
 
           <Link to="/about" className="btn btn-primary">
-            More About Me
+            My story
           </Link>
         </div>
 
         <div className="about-grid">
-          <div className="about-card">
-            <div className="about-card-icon">
-              <FaCode />
+          {PILLARS.map((pillar, index) => (
+            <div
+              className={`about-card ${pillar.tag ? "about-card-core" : ""}`}
+              key={pillar.title}
+              data-reveal
+              style={{ "--delay": `${index * 90}ms` }}
+            >
+              <div className="about-card-icon">{pillar.icon}</div>
+
+              <h3>
+                {pillar.title}
+                {pillar.tag && <span className="pillar-tag">{pillar.tag}</span>}
+              </h3>
+
+              <p>{pillar.text}</p>
             </div>
-
-            <h3>Software Development</h3>
-
-            <p>
-              Building modern, responsive web applications with clean,
-              maintainable code.
-            </p>
-          </div>
-
-          <div className="about-card">
-            <div className="about-card-icon">
-              <FaCloud />
-            </div>
-
-            <h3>Cloud Computing</h3>
-
-            <p>
-              Designing scalable cloud infrastructure using cloud best
-              practices.
-            </p>
-          </div>
-
-          <div className="about-card">
-            <div className="about-card-icon">
-              <FaBrain />
-            </div>
-
-            <h3>AI & Continuous Learning</h3>
-
-            <p>
-              Leveraging AI to improve productivity while continuously expanding
-              my skills through certifications, hands-on projects, and emerging
-              technologies.
-            </p>
-          </div>
-
-          <div className="about-card">
-            <div className="about-card-icon">
-              <FaLightbulb />
-            </div>
-
-            <h3>Problem Solver</h3>
-
-            <p>
-              Turning complex business challenges into practical, scalable
-              digital solutions through thoughtful design and modern
-              technologies.
-            </p>
-          </div>
+          ))}
         </div>
       </div>
     </section>
