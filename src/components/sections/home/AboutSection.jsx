@@ -41,6 +41,7 @@ const BADGES = {
   migracode: { text: "{ MigraCode }", label: "MigraCode Barcelona" },
   mckinsey: { text: "McKinsey.org", label: "McKinsey" },
   alx: { text: "ALX", label: "ALX Africa" },
+  ai: { icon: <TbSparkles />, label: "AI course" },
 };
 
 const TABS = [

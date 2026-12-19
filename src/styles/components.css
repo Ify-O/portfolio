@@ -4295,6 +4295,11 @@ h3,
   color: #fff;
 }
 
+.badge-ai {
+  background: var(--color-deep);
+  color: #fff;
+}
+
 /* ---------- Project logos ---------- */
 
 .project-cover {

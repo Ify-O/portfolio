@@ -37,7 +37,7 @@ export const PROOF_POINTS = [
   { value: "8+ yrs", label: "Sales, business development and client relationships" },
   { value: "2+ yrs", label: "Paid media across Google, Meta and TikTok" },
   { value: "AWS", label: "Certified Cloud Practitioner and trained software developer" },
-  { value: "Master's", label: "in Management, Magna Cum Laude" },
+  { value: "Master's", label: "in Business Management, Magna Cum Laude" },
 ];
 
 // ---------- About ----------
@@ -108,7 +108,7 @@ export const EXPERIENCE = [
   {
     role: "High-Value Account Manager, Google Ads",
     company: "TP · UK & Ireland",
-    period: "Current role",
+    period: "Oct 2026 to present",
     points: [
       "Build relationships with high-value Google Ads clients across the UK and Ireland.",
       "Find optimisation and growth opportunities in their accounts and pitch strategic solutions that drive revenue growth.",
@@ -163,6 +163,12 @@ export const EXPERIENCE = [
 ];
 
 export const CERTIFICATIONS = [
+  {
+    title: "Agentic Engineering Course",
+    badge: "ai",
+    issuer: "AI agents and agentic workflows",
+    year: "Completed",
+  },
   {
     title: "Google Ads Search Certification",
     badge: "google",
@@ -235,7 +241,7 @@ export const CERTIFICATIONS = [
 
 export const EDUCATION = [
   {
-    title: "Master of Business Management",
+    title: "Master's in Business Management",
     school: "EU Business School, Barcelona (with UCAM degree)",
     period: "Sep 2022 to Jul 2025",
     note: "Magna Cum Laude",
