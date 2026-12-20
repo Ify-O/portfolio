@@ -4,6 +4,12 @@
 
 import kiakiaLogo from "../../../assets/kiakia-logo.svg";
 import trinillianLogo from "../../../assets/trinillian-logo.svg";
+import trinSite1 from "../../../assets/trinillian-site-1.jpg";
+import trinSite2 from "../../../assets/trinillian-site-2.jpg";
+import trinSite3 from "../../../assets/trinillian-site-3.jpg";
+import trinSite4 from "../../../assets/trinillian-site-4.jpg";
+
+const TRIN_SITE = [trinSite1, trinSite2, trinSite3, trinSite4];
 
 export function KiakiaDemo() {
   return (
@@ -81,6 +87,22 @@ export function TrinillianDemo() {
             <li style={{ "--i": 1 }}>Booking confirmed by email</li>
             <li style={{ "--i": 2 }}>Two-factor admin sign-in</li>
           </ul>
+        </div>
+      </div>
+
+      <div className="tr-site">
+        <div className="tr-bar">
+          <i />
+          <i />
+          <i />
+          <span>trinillian digital · home</span>
+        </div>
+        <div className="tr-site-view">
+          <div className="tr-site-strip">
+            {TRIN_SITE.map((src) => (
+              <img key={src} src={src} alt="" loading="lazy" decoding="async" />
+            ))}
+          </div>
         </div>
       </div>
     </div>

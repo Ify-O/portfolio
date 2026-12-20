@@ -4404,7 +4404,17 @@ h3,
 @keyframes kk-bob { 50% { transform: translateY(-3px); } }
 
 /* Trinillian Digital: a client's booking site, in the client's own colours */
-.demo-trin { background: linear-gradient(135deg, #3B2559, #261C35); }
+.demo-trin { background: linear-gradient(135deg, #2F7A55, #1C4D36); }
+/* 16s loop: booking form, then the real site scrolls past */
+.demo-trin .tr-window, .demo-trin .tr-site { position: absolute; left: 8%; top: 8%; width: 84%; height: 84%; }
+.demo-trin .tr-window { animation: tr-phase-a 16s infinite; }
+.tr-site { border-radius: 12px; overflow: hidden; background: #FBF6EE; box-shadow: 0 16px 36px rgba(0, 0, 0, .3); display: flex; flex-direction: column; opacity: 0; animation: tr-phase-b 16s infinite; }
+.tr-site-view { position: relative; flex: 1; overflow: hidden; }
+.tr-site-strip { position: absolute; inset: 0 0 auto 0; animation: tr-scroll 16s infinite; }
+.project-image .tr-site-strip img { display: block; width: 100%; height: auto; object-fit: initial; }
+@keyframes tr-phase-a { 0%, 44% { opacity: 1; transform: none; } 50%, 96% { opacity: 0; transform: translateY(-10px); } 100% { opacity: 1; transform: none; } }
+@keyframes tr-phase-b { 0%, 46% { opacity: 0; transform: translateY(10px); } 52%, 94% { opacity: 1; transform: none; } 99%, 100% { opacity: 0; } }
+@keyframes tr-scroll { 0%, 54% { transform: translateY(0); } 62%, 66% { transform: translateY(-25%); } 74%, 78% { transform: translateY(-50%); } 86%, 100% { transform: translateY(-75%); } }
 .tr-window { width: 84%; height: 84%; background: #FBF6EE; border-radius: 12px; overflow: hidden; box-shadow: 0 16px 36px rgba(0, 0, 0, .3); display: flex; flex-direction: column; font-size: 12px; color: #261C35; }
 .tr-bar { display: flex; align-items: center; gap: 5px; padding: 6px 10px; background: #ECE3D6; }
 .tr-bar span { margin-left: 8px; font-size: 10.5px; color: #6B6079; }
@@ -4426,6 +4436,7 @@ h3,
 
 @media (prefers-reduced-motion: reduce) {
   .demo *, .demo *::before, .demo *::after { animation: none !important; }
+  .tr-site { display: none; }
   .kk-say-2, .kk-badge, .kk-list li, .kk-draft, .tr-checks li { opacity: 1; transform: none; }
   .tr-field em::after { width: 60%; }
 }
@@ -4439,15 +4450,36 @@ h3,
 .header { border-top-color: var(--color-red); }
 .typed-text { color: var(--color-red); }
 .typed-caret,
-.section-label::before,
 .hero-image-frame::after,
-.kk-badge { background: var(--color-red); }
+.kk-badge,
+.pillar-tag { background: var(--color-red); }
 .hero-greeting,
 .section-label,
 .about-hero .section-label,
+.technologies .section-label,
 .featured-projects .section-label,
+.certifications-heading .section-label,
 .cta .section-label,
-.mission-label { color: var(--color-red); }
+.cta-simple .section-label,
+.mission-label,
+.project-stage { color: var(--color-red); }
+
+/* Section labels: red words, blue dash */
+.section-label::before,
+.cta .section-label::before { background: var(--color-accent); }
+
+/* Logo in red */
+.logo { color: var(--color-red); }
+.logo:hover { color: var(--color-accent); }
+
+/* The three roles under the name, one colour each */
+.hero-roles li:nth-child(1) { color: var(--color-red); }
+.hero-roles li:nth-child(2) { color: var(--color-accent); }
+.hero-roles li:nth-child(3) { color: var(--color-deep); }
+.hero-roles li + li::before { color: var(--color-muted); }
+
+.navigation-menu .nav-link:hover,
+.navigation-menu .nav-menu a:hover { color: var(--color-red); }
 .btn-primary:hover {
   --btn-bg: var(--color-red);
   background-color: var(--color-red);
