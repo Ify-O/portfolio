@@ -8,13 +8,12 @@ import {
   TbHierarchy3,
 } from "react-icons/tb";
 
-import profile from "../assets/profile.png";
 import CTA from "../components/sections/home/CTA";
 import { PROOF_POINTS } from "../data/profile";
 
 const NOW = [
   {
-    title: "Account strategy",
+    title: "Strategy and revenue growth",
     text: "Own the growth plan for high-value Google Ads clients across the UK and Ireland, and pitch the opportunities that move revenue.",
   },
   {
@@ -44,13 +43,13 @@ const PATH = [
   },
   {
     when: "2022 to 2026",
-    title: "Strategy and technology",
-    text: "Master's in Business Management (Magna Cum Laude), AWS Certified Cloud Practitioner and a 600+ hour software development programme.",
+    title: "Skill building",
+    text: "A Master's in Business Management (Magna Cum Laude), then technology: AWS cloud certification, a 600+ hour software programme and AI training, including agentic engineering.",
   },
   {
     when: "Today",
-    title: "Paid media, data and AI",
-    text: "High-Value Account Manager for Google Ads, building AI agents and automations alongside.",
+    title: "Strategy, data and AI",
+    text: "Leading client growth with strategy and data analysis, and building AI into how the work gets done.",
   },
 ];
 
@@ -98,19 +97,14 @@ export default function About() {
               Commercial instinct. <span>Technical depth.</span>
             </h1>
             <p className="ab-lead">
-              I&apos;m an AI and paid media professional with 8+ years in
-              commercial roles. I founded and scaled a business, studied
-              strategy, then learned to build. Today I bring all of that to one
-              job: turning business problems into results that show up in the
-              data.
+              I work where business, technology and AI meet. Over 8+ years I
+              have founded and scaled a business, studied strategy and learned
+              to build, so I can take a problem from the commercial question to
+              the data, the system and the result.
             </p>
             <Link to="/?section=projects" className="btn btn-primary">
               See my work
             </Link>
-          </div>
-
-          <div className="ab-photo" data-reveal>
-            <img src={profile} alt="Ifeoma Osegbo" loading="eager" />
           </div>
         </div>
 

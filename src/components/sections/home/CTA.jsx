@@ -31,8 +31,8 @@ export default function CTA() {
           <h2>Let's build what's next.</h2>
 
           <p className="cta-description">
-            Open to roles where AI, paid media and technology meet, and to
-            freelance projects in AI automation, paid media and web.
+            Open to roles and projects where business, technology and AI
+            meet, and to conversations about what we could build together.
           </p>
 
           <ul className="contact-icons">
