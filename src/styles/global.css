@@ -6,27 +6,29 @@
 ===================================================== */
 
 :root {
-  /* Editorial palette: cream and sand neutrals, one burnt orange.
-     The orange is dark enough to be used as small text on the
-     cream and sand backgrounds, and white text sits on it well. */
-  --color-accent: #B8431C;
-  --color-accent-rgb: 184, 67, 28;
+  /* Editorial palette: cloud grey neutrals, deep pine as the main
+     colour and a bold deep red for small touches. Both are dark
+     enough for small text on the grey, and white text sits on them. */
+  --color-accent: #14463F;
+  --color-accent-rgb: 20, 70, 63;
+  --color-red: #A4161A;
+  --color-red-rgb: 164, 22, 26;
   --color-on-accent: #FFFFFF;
 
   --color-primary: #1C1C1C;      /* ink: headings and main text */
   --color-primary-rgb: 28, 28, 28;
-  --color-secondary: #FFFDF9;    /* cream page */
-  --color-sand: #F6F1EA;
-  --color-deep: #14463F;         /* deep pine: second, deeper colour */
-  --color-deep-rgb: 20, 70, 63;
-  --color-peach: #F6E1D3;        /* soft orange tint for highlights */         /* alternate sections */
+  --color-secondary: #F2F3F2;    /* cloud grey page */
+  --color-sand: #E9ECEA;
+  --color-deep: #0F332E;         /* darker pine for shapes and hovers */
+  --color-deep-rgb: 15, 51, 46;
+  --color-peach: #DCE8E2;        /* soft pine tint for highlights */         /* alternate sections */
   --color-surface: #FFFFFF;      /* cards */
-  --color-soft: #F1EADF;         /* tags, photo background */
-  --color-soft-hover: #E7DDCE;
+  --color-soft: #E3E8E5;         /* tags, photo background */
+  --color-soft-hover: #D7DED9;
 
   --color-text: #1C1C1C;
   --color-muted: #5E5E5E;
-  --color-border: #E4DCD0;
+  --color-border: #D9DFDB;
 
   --color-success: #2F855A;
   --color-error: #C53030;

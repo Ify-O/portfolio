@@ -4429,3 +4429,30 @@ h3,
   .kk-say-2, .kk-badge, .kk-list li, .kk-draft, .tr-checks li { opacity: 1; transform: none; }
   .tr-field em::after { width: 60%; }
 }
+
+
+/* ===========================
+   DEEP RED TOUCHES
+   Small accents only; deep pine stays the main colour.
+=========================== */
+
+.header { border-top-color: var(--color-red); }
+.typed-text { color: var(--color-red); }
+.typed-caret,
+.section-label::before,
+.hero-image-frame::after,
+.kk-badge { background: var(--color-red); }
+.hero-greeting,
+.section-label,
+.about-hero .section-label,
+.featured-projects .section-label,
+.cta .section-label,
+.mission-label { color: var(--color-red); }
+.btn-primary:hover {
+  --btn-bg: var(--color-red);
+  background-color: var(--color-red);
+  border-color: var(--color-red);
+}
+.cta-button:hover { background: var(--color-red); }
+.project-links .try-it { background: var(--color-red); border-color: var(--color-red); color: #fff; }
+.project-links .try-it:hover { background: var(--color-deep); border-color: var(--color-deep); }
