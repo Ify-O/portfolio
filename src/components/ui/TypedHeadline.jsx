@@ -16,9 +16,9 @@ const prefersReducedMotion = () =>
  */
 export default function TypedHeadline({ lead, phrases, srText }) {
   const [phraseIndex, setPhraseIndex] = useState(0);
-  const [text, setText] = useState(() =>
-    prefersReducedMotion() ? phrases[0] : "",
-  );
+  // Start with the first phrase already shown, so the headline appears at
+  // once (faster first paint), then the typing loop takes over.
+  const [text, setText] = useState(phrases[0]);
   const [isDeleting, setIsDeleting] = useState(false);
   const [isPaused, setIsPaused] = useState(prefersReducedMotion);
 

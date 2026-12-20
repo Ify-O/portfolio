@@ -290,7 +290,8 @@ export const PROJECTS = [
     result:
       "A working product with a demo mode across six platforms, customer privacy controls, and export of opted-in customers to Google Ads.",
     tags: ["AI agent", "Claude", "MCP", "Python", "FastAPI", "PostgreSQL", "React"],
-    code: "https://github.com/Ify-O/kiakia",
+    live: "https://ify-o.github.io/kiakia-demo/",
+    code: "https://github.com/Ify-O/kiakia-demo",
   },
   {
     title: "Trinillian Digital website",

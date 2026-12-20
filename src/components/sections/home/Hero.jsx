@@ -1,4 +1,4 @@
-import profile from "../../../assets/profile.png";
+import profile from "../../../assets/profile.webp";
 
 import TypedHeadline from "../../ui/TypedHeadline";
 import {
@@ -19,7 +19,7 @@ export default function Hero() {
             Hello, I'm
           </p>
 
-          <h1 className="hero-name hero-in" style={{ "--i": 1 }}>
+          <h1 className="hero-name hero-in hero-in-visible" style={{ "--i": 1 }}>
             Ifeoma
             <br />
             Osegbo
@@ -35,7 +35,7 @@ export default function Hero() {
             ))}
           </ul>
 
-          <div className="hero-in" style={{ "--i": 3 }}>
+          <div className="hero-in hero-in-visible" style={{ "--i": 3 }}>
             <TypedHeadline
               lead={HEADLINE_LEAD}
               phrases={HEADLINE_PHRASES}
@@ -63,8 +63,8 @@ export default function Hero() {
               <img
                 src={profile}
                 alt="Ifeoma Osegbo"
-                width="1006"
-                height="1310"
+                width="629"
+                height="820"
                 fetchpriority="high"
               />
             </div>
