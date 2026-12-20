@@ -13,20 +13,20 @@ import { PROOF_POINTS } from "../data/profile";
 
 const NOW = [
   {
+    title: "Consultative partnership",
+    text: "Build long-term relationships with high-value Google Ads clients across the UK and Ireland, and consult with them to understand their goals for each quarter.",
+  },
+  {
     title: "Strategy and revenue growth",
-    text: "Own the growth plan for high-value Google Ads clients across the UK and Ireland, and pitch the opportunities that move revenue.",
+    text: "Turn those goals into a plan: find the optimisation and growth opportunities in each account and pitch the strategic solutions that drive revenue.",
   },
   {
     title: "Data analysis",
-    text: "Analyse account and campaign data to find what is working, explain why, and report strategically to clients.",
+    text: "Analyse account and campaign data to see what is working and why, and use it to report strategically and shape the next move.",
   },
   {
-    title: "AI and automation",
-    text: "Use AI agents and automation to take repetitive work off a team and connect CRMs, marketing tools and data.",
-  },
-  {
-    title: "Web and cloud",
-    text: "Build the landing pages and web apps a campaign needs, and deploy them securely in the cloud.",
+    title: "AI in the daily work",
+    text: "Use AI to work faster across research, analysis and reporting, and to create creative assets for clients.",
   },
 ];
 
