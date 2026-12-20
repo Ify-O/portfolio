@@ -2,8 +2,15 @@ import { FaGithub, FaBookOpen } from "react-icons/fa";
 import { TbPlayerPlay } from "react-icons/tb";
 
 import { PROJECTS } from "../../../data/profile";
+import { KiakiaDemo, TrinillianDemo, ScrollShot } from "./ProjectDemos";
 
 function ProjectCover({ project }) {
+  if (project.cover === "kiakia") return <KiakiaDemo />;
+  if (project.cover === "trinillian") return <TrinillianDemo />;
+  if (project.cover === "scroll") {
+    return <ScrollShot src={project.image} title={project.title} />;
+  }
+
   if (project.image) {
     return (
       <div className="project-image">

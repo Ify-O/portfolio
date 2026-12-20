@@ -9,11 +9,11 @@ import ucamDiploma from "../assets/ucam-certification.jpg";
 import webDevCertificate from "../assets/WebDev_Ifeoma_Completion.png";
 
 import awsProjectImage from "../assets/aws-three-tier.png";
-import investIqImage from "../assets/InvestIQ.jpg";
+import investIqImage from "../assets/investiq-site.jpg";
 import chatAppImage from "../assets/chat-app.png";
 import kiakiaLogo from "../assets/kiakia-logo.svg";
 import trinillianLogo from "../assets/trinillian-logo.svg";
-import wholesaleImage from "../assets/wholesale-hub.jpg";
+import wholesaleImage from "../assets/wholesale-site.jpg";
 
 // ---------- Hero ----------
 
@@ -280,6 +280,7 @@ export const PROJECTS = [
   {
     title: "Kiakia",
     category: "AI agent · Product",
+    cover: "kiakia",
     logo: kiakiaLogo,
     featured: true,
     problem:
@@ -293,13 +294,14 @@ export const PROJECTS = [
   },
   {
     title: "Trinillian Digital website",
-    category: "Business website · Security",
+    category: "Client website · Security",
+    cover: "trinillian",
     logo: trinillianLogo,
     featured: true,
     problem:
-      "A digital agency needed a site that takes bookings and enquiries without putting client data at risk.",
+      "Trinillian Digital, a digital agency, needed a website that takes bookings and enquiries without putting its clients' data at risk.",
     action:
-      "Built with Node.js and Express, plain HTML, CSS and JavaScript: every form field encrypted with AES-256-GCM, a two-factor admin area, email-confirmed bookings, CSRF protection, a strict content security policy and accessibility checked throughout. Claude helped me build and review faster; the security work is verified by automated tests.",
+      "Built the company's site with Node.js and Express, plain HTML, CSS and JavaScript: every form field encrypted with AES-256-GCM, a two-factor admin area, email-confirmed bookings, CSRF protection, a strict content security policy and accessibility checked throughout. Claude helped me build and review faster; the security work is verified by automated tests.",
     result:
       "Every finding from an independent security review fixed and covered by automated tests. Launching soon.",
     tags: ["Node.js", "Express", "AES-256-GCM", "2FA", "CSP", "Accessibility"],
@@ -308,6 +310,7 @@ export const PROJECTS = [
     title: "Wholesale Accessories Hub",
     category: "Business website",
     image: wholesaleImage,
+    cover: "scroll",
     featured: true,
     problem:
       "Retailers needed an easy way to discover a wholesale range and get in touch.",
@@ -335,6 +338,7 @@ export const PROJECTS = [
     title: "Investment IQ",
     category: "Product · Team MVP",
     image: investIqImage,
+    cover: "scroll",
     problem:
       "Beginner investors struggle to know which values-aligned portfolio options suit them.",
     action:
@@ -348,6 +352,7 @@ export const PROJECTS = [
     title: "Real-Time Chat App",
     category: "Full-stack",
     image: chatAppImage,
+    cover: "scroll",
     problem:
       "Live chat without WebSockets has to keep messages, edits and reactions in sync and handle errors cleanly.",
     action:
