@@ -100,7 +100,7 @@ export function TrinillianDemo() {
         <div className="tr-site-view">
           <div className="tr-site-strip">
             {TRIN_SITE.map((src) => (
-              <img key={src} src={src} alt="" loading="lazy" decoding="async" />
+              <img key={src} src={src} alt="" width="800" height="500" loading="lazy" decoding="async" />
             ))}
           </div>
         </div>
