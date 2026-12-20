@@ -6,29 +6,29 @@
 ===================================================== */
 
 :root {
-  /* Editorial palette: cloud grey neutrals, deep pine as the main
+  /* Editorial palette: light grey neutrals, cobalt blue as the main
      colour and a bold deep red for small touches. Both are dark
      enough for small text on the grey, and white text sits on them. */
-  --color-accent: #14463F;
-  --color-accent-rgb: 20, 70, 63;
+  --color-accent: #2346B8;
+  --color-accent-rgb: 35, 70, 184;
   --color-red: #A4161A;
   --color-red-rgb: 164, 22, 26;
   --color-on-accent: #FFFFFF;
 
   --color-primary: #1C1C1C;      /* ink: headings and main text */
   --color-primary-rgb: 28, 28, 28;
-  --color-secondary: #F2F3F2;    /* cloud grey page */
-  --color-sand: #E9ECEA;
-  --color-deep: #0F332E;         /* darker pine for shapes and hovers */
-  --color-deep-rgb: 15, 51, 46;
-  --color-peach: #DCE8E2;        /* soft pine tint for highlights */         /* alternate sections */
+  --color-secondary: #ECEEF1;    /* light grey page */
+  --color-sand: #E3E6EB;
+  --color-deep: #0E1B3D;         /* deep navy for shapes and hovers */
+  --color-deep-rgb: 14, 27, 61;
+  --color-peach: #DEE5F5;        /* soft blue tint for highlights */         /* alternate sections */
   --color-surface: #FFFFFF;      /* cards */
-  --color-soft: #E3E8E5;         /* tags, photo background */
-  --color-soft-hover: #D7DED9;
+  --color-soft: #DFE3EA;         /* tags, photo background */
+  --color-soft-hover: #D2D8E2;
 
   --color-text: #1C1C1C;
   --color-muted: #5E5E5E;
-  --color-border: #D9DFDB;
+  --color-border: #D3D8E0;
 
   --color-success: #2F855A;
   --color-error: #C53030;
