@@ -309,16 +309,16 @@ export const PROJECTS = [
   },
   {
     title: "Wholesale Accessories Hub",
-    category: "Business website",
+    category: "Business website · Security",
     image: wholesaleImage,
     cover: "scroll",
     featured: true,
     problem:
       "Retailers needed an easy way to discover a wholesale range and get in touch.",
     action:
-      "Built a responsive multi-page catalogue site in HTML, CSS and JavaScript, with contact automation, WhatsApp integration and form handling, deployed on Netlify.",
+      "Built and keep improving a responsive multi-page catalogue site in HTML, CSS and JavaScript for a wholesale jewelry brand: a premium redesign, a WhatsApp enquiry button on every product, a spam-protected contact form that checks phone numbers, and a strict content security policy with security headers. Claude helped me build and review faster.",
     result: "Live on Netlify, with enquiries routed straight to the business.",
-    tags: ["HTML", "CSS", "JavaScript", "Netlify", "WhatsApp"],
+    tags: ["HTML", "CSS", "JavaScript", "Netlify", "CSP", "WhatsApp"],
     live: "https://wholesaleaccessorieshub.netlify.app/",
     code: "https://github.com/Ify-O/Wholesale-Accessories-Hub-Website",
   },
