@@ -32,7 +32,7 @@ export default function CTA() {
 
           <p className="cta-description">
             Open to roles and projects where business, technology and AI
-            meet, and to conversations about what we could build together.
+            intersect, and to conversations about what we could build together.
           </p>
 
           <ul className="contact-icons">

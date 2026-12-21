@@ -43,7 +43,7 @@ export const PROOF_POINTS = [
 // ---------- About ----------
 
 export const BIO =
-  "I work where business, technology and AI meet. Today I manage high-value Google Ads accounts across the UK and Ireland. Before that, I founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue. I build with Claude and Gemini, write software and deploy to the cloud, so I can take an idea from strategy to a working tool.";
+  "I work where business, technology and AI intersect. Today I manage high-value Google Ads accounts across the UK and Ireland. Before that, I founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue. I build with Claude and Gemini, write software and deploy to the cloud, so I can take an idea from strategy to a working tool.";
 
 export const MISSION =
   "Put AI to work where it saves teams time and wins them customers: in their campaigns, their CRM and their website. Always responsibly, with data protected, decisions explainable and a human in the loop where it matters.";

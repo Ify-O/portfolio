@@ -4585,3 +4585,9 @@ h3,
    so the browser can count the page as loaded straight away */
 .hero-in-visible { animation-name: heroInMove; }
 @keyframes heroInMove { from { transform: translateY(18px); } to { transform: none; } }
+
+/* Tools: a mix of blue, red and navy icons */
+.tool-hang:nth-child(3n + 1) .tool-icon { color: var(--color-accent); }
+.tool-hang:nth-child(3n + 2) .tool-icon { color: var(--color-red); }
+.tool-hang:nth-child(3n) .tool-icon { color: var(--color-deep); }
+.tool-hang:hover .tool-name { color: var(--color-red); }

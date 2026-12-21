@@ -97,7 +97,7 @@ export default function About() {
               Commercial instinct. <span>Technical depth.</span>
             </h1>
             <p className="ab-lead">
-              I work where business, technology and AI meet. Over 8+ years I
+              I work where business, technology and AI intersect. Over 8+ years I
               have founded and scaled a business, studied strategy and learned
               to build, so I can take a problem from the commercial question to
               the data, the system and the result.
