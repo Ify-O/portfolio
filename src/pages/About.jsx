@@ -6,28 +6,37 @@ import {
   TbShieldCheck,
   TbClockCheck,
   TbHierarchy3,
+  TbHeartHandshake,
+  TbWorld,
+  TbCoffee,
 } from "react-icons/tb";
 
 import CTA from "../components/sections/home/CTA";
-import { PROOF_POINTS } from "../data/profile";
 
-const NOW = [
+const DRIVES = [
   {
-    title: "Consultative partnership",
-    text: "Build long-term relationships with high-value clients across the UK and Ireland, and consult with them to understand their goals for each quarter.",
+    icon: <TbHeartHandshake />,
+    title: "Helping people",
+    text: "Supporting people is what fulfils me most. Changing lives one person at a time: one drop of help, one drop of support, one drop of happiness at a time.",
   },
   {
-    title: "Strategy and revenue growth",
-    text: "Turn those goals into a plan: find the optimisation and growth opportunities in each account and pitch the strategic solutions that drive revenue.",
+    icon: <TbWorld />,
+    title: "People and the planet",
+    text: "I care about humanity and the world we are shaping, and about technology, AI included, being used to make both better.",
   },
   {
-    title: "Data analysis",
-    text: "Analyse account data to see what is working and why, and use it to report strategically and shape the next move.",
+    icon: <TbCoffee />,
+    title: "Giving, and filling my cup",
+    text: "I give a lot, and I have learned to fill my own cup too, so I can keep showing up fully for others.",
   },
-  {
-    title: "AI in the daily work",
-    text: "Use AI to work faster across research, analysis and reporting, and to create creative assets for clients.",
-  },
+];
+
+const MOTTO = [
+  "Happiest with friends and family.",
+  "Always up for a hike, especially for a good cause.",
+  "A good book or a good film never hurts.",
+  "Quick to laugh, and finding joy in the little things.",
+  "Grounded by my faith and the people I love.",
 ];
 
 const PATH = [
@@ -94,42 +103,33 @@ export default function About() {
           <div className="ab-hero-text" data-reveal>
             <p className="section-label">ABOUT ME</p>
             <h1>
-              Commercial instinct. <span>Technical depth.</span>
+              People first. <span>Purpose always.</span>
             </h1>
             <p className="ab-lead">
-              I work where business, technology and AI intersect. Over 8+ years I
-              have founded and scaled a business, studied strategy and learned
-              to build, so I can take a problem from the commercial question to
-              the data, the system and the result.
+              What fulfils me most is helping people: solving a problem that
+              makes someone&apos;s work easier, supporting a client to grow, or
+              simply being there for someone. Knowing I have made a difference,
+              even for one person, is what keeps me going.
             </p>
             <Link to="/?section=projects" className="btn btn-primary">
               See my work
             </Link>
           </div>
         </div>
-
-        <ul className="container-custom ab-stats" aria-label="Highlights">
-          {PROOF_POINTS.map((p) => (
-            <li key={p.value}>
-              <b>{p.value}</b>
-              <span>{p.label}</span>
-            </li>
-          ))}
-        </ul>
       </section>
 
-      <section className="ab-now">
+      <section className="ab-drives">
         <div className="container-custom">
           <div className="ab-head" data-reveal>
-            <p className="section-label">WHAT I DO NOW</p>
-            <h2>High-Value Account Manager, Google Ads</h2>
-            <p>TP · clients across the UK and Ireland, since October 2026</p>
+            <p className="section-label">WHAT DRIVES ME</p>
+            <h2>Impact, one person at a time</h2>
           </div>
-          <div className="ab-now-grid">
-            {NOW.map((n, i) => (
-              <article key={n.title} data-reveal style={{ "--delay": `${i * 90}ms` }}>
-                <h3>{n.title}</h3>
-                <p>{n.text}</p>
+          <div className="ab-bring-grid">
+            {DRIVES.map((d, i) => (
+              <article key={d.title} data-reveal style={{ "--delay": `${i * 90}ms` }}>
+                <span className="ab-icon" aria-hidden="true">{d.icon}</span>
+                <h3>{d.title}</h3>
+                <p>{d.text}</p>
               </article>
             ))}
           </div>
@@ -154,32 +154,17 @@ export default function About() {
         </div>
       </section>
 
-      <section className="ab-life">
-        <div className="container-custom ab-life-grid">
+      <section className="ab-motto">
+        <div className="container-custom ab-motto-grid">
           <div className="ab-head" data-reveal>
-            <p className="section-label">BEYOND THE WORK</p>
-            <h2>More to give</h2>
+            <p className="section-label">OFF THE CLOCK</p>
+            <h2>The human side</h2>
           </div>
-          <div className="ab-life-text" data-reveal>
-            <p>
-              In 2022 I left Nigeria with a feeling I couldn&apos;t ignore: I
-              had more to give, to myself, to the people around me and to the
-              world. I moved to learn and to see more of the world, and
-              that&apos;s what I&apos;m doing: building a community, learning
-              new things and growing into the next version of myself.
-            </p>
-            <p>
-              At my core, I care about people. When I&apos;m not working,
-              you&apos;ll usually find me with friends and family, or out
-              helping where I can, through volunteering, a charity hike or
-              anything for a good cause. I&apos;m always up for one.
-            </p>
-            <p className="ab-life-quote">
-              I love to laugh and find joy in the little things. My faith,
-              balance and time with the people I love are what keep me
-              grounded.
-            </p>
-          </div>
+          <ul className="ab-motto-list" data-reveal>
+            {MOTTO.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
         </div>
       </section>
 
