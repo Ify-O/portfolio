@@ -17,6 +17,7 @@ import {
   BIO,
   MISSION,
   TOP_SKILLS,
+  SOFT_SKILLS,
   EXPERTISE,
   EXPERIENCE,
   CERTIFICATIONS,
@@ -200,6 +201,13 @@ export default function AboutSection() {
           <h3 className="skills-heading">Top skills</h3>
           <ul className="skill-list">
             {TOP_SKILLS.map((skill) => (
+              <li key={skill}>{skill}</li>
+            ))}
+          </ul>
+
+          <h3 className="skills-heading">How I work with people</h3>
+          <ul className="skill-list skill-list-soft">
+            {SOFT_SKILLS.map((skill) => (
               <li key={skill}>{skill}</li>
             ))}
           </ul>

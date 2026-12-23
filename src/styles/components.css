@@ -4591,3 +4591,15 @@ h3,
 .tool-hang:nth-child(3n + 2) .tool-icon { color: var(--color-red); }
 .tool-hang:nth-child(3n) .tool-icon { color: var(--color-deep); }
 .tool-hang:hover .tool-name { color: var(--color-red); }
+
+/* Soft skills: red-edged chips so they read as a second group */
+.skill-list-soft li { border-color: rgba(var(--color-red-rgb), 0.35); color: var(--color-red); background: rgba(var(--color-red-rgb), 0.06); }
+
+/* About: beyond the work */
+.about-v2 > .ab-life { background: var(--color-surface); }
+.ab-life-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 48px; align-items: start; }
+.ab-life-text p + p { margin-top: 1rem !important; }
+.about-v2 > section .ab-life-quote { font-family: var(--font-serif); font-style: italic; font-size: 1.25rem; color: var(--color-red); border-left: 4px solid var(--color-accent); padding-left: 18px; }
+@media (max-width: 960px) { .ab-life-grid { grid-template-columns: 1fr; gap: 12px; } }
+.skill-list.skill-list-soft li, .skill-list.skill-list-soft li:nth-child(n) { background: rgba(var(--color-red-rgb), 0.07); border: 1px solid rgba(var(--color-red-rgb), 0.3); color: var(--color-red); }
+.about-v2 .ab-life .section-label { color: var(--color-red); }

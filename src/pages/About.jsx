@@ -154,6 +154,34 @@ export default function About() {
         </div>
       </section>
 
+      <section className="ab-life">
+        <div className="container-custom ab-life-grid">
+          <div className="ab-head" data-reveal>
+            <p className="section-label">BEYOND THE WORK</p>
+            <h2>More to give</h2>
+          </div>
+          <div className="ab-life-text" data-reveal>
+            <p>
+              In 2022 I left Nigeria with a feeling I couldn&apos;t ignore: I
+              had more to give, to myself, to the people around me and to the
+              world. I moved to learn and to see more of the world, and
+              that&apos;s what I&apos;m doing: building a community, learning
+              new things and growing into the next version of myself.
+            </p>
+            <p>
+              At my core, I care about people. When I&apos;m not working,
+              you&apos;ll find me with friends. If not with friends, then
+              volunteering, listening or helping out where I can. And if not
+              there, with my family.
+            </p>
+            <p className="ab-life-quote">
+              I love to laugh and find happiness in the little things. Balance,
+              and time with the people I love, is what keeps me grounded.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="ab-bring">
         <div className="container-custom">
           <div className="ab-head" data-reveal>

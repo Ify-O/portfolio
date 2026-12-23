@@ -31,11 +31,11 @@ export const HEADLINE_PHRASES = [
 export const HEADLINE_SCREEN_READER_TEXT =
   "I turn business problems into AI agents that do real work, client relationships that grow revenue, workflows that run themselves, sales pipelines that connect, data you can act on, and solutions that launch fast and scale.";
 
-export const ROLES = ["Account Strategy", "AI & Automation", "Web & Cloud"];
+export const ROLES = ["Strategic Growth", "AI & Automation", "Web & Cloud"];
 
 export const PROOF_POINTS = [
   { value: "8+ yrs", label: "Sales, business development and client relationships" },
-  { value: "8 figures", label: "annual revenue (₦) at the B2B business I founded and scaled" },
+  { value: "Today", label: "High-value account strategist, Google Ads: scaling accounts, revenue growth and campaign optimisation" },
   { value: "Tech & AI", label: "AWS certified, trained in software development and AI" },
   { value: "Master's", label: "in Business Management, Magna Cum Laude" },
 ];
@@ -43,10 +43,10 @@ export const PROOF_POINTS = [
 // ---------- About ----------
 
 export const BIO =
-  "I work where business, technology and AI intersect. Today I manage relationships and growth strategy for high-value clients across the UK and Ireland. Before that, I founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue. I also build: AI agents, software and cloud solutions, so I can take an idea from strategy to a working tool.";
+  "I have always found myself where business and technology intersect, and more recently AI. What drives me is creating solutions that help people. Today I manage relationships and growth strategy for high-value clients across the UK and Ireland markets. Before that, I founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue. I also build AI agents, software and cloud solutions, so I can take an idea from strategy to a working solution.";
 
 export const MISSION =
-  "Put AI to work where it saves teams time and wins them customers: in their customer relationships, their sales process and their systems. Always responsibly, with data protected, decisions explainable and a human in the loop where it matters.";
+  "Help people and teams get time back for the work that matters: using AI to make sales teams and customer relationships more productive, so companies save time and win customers. Always ethically and responsibly, with people's data protected, decisions explainable and a human in the loop where it matters.";
 
 export const TOP_SKILLS = [
   "Strategic account management",
@@ -65,6 +65,17 @@ export const TOP_SKILLS = [
   "Business development",
   "Negotiation",
   "Paid media",
+];
+
+export const SOFT_SKILLS = [
+  "Active listening",
+  "Empathy",
+  "Building trust",
+  "Clear communication",
+  "Problem solving",
+  "Adaptability",
+  "Curiosity",
+  "Integrity",
 ];
 
 export const EXPERTISE = [
