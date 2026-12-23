@@ -17,17 +17,17 @@ const DRIVES = [
   {
     icon: <TbHeartHandshake />,
     title: "Helping people",
-    text: "Supporting people is what fulfils me most. Changing lives one person at a time: one drop of help, one drop of support, one drop of happiness at a time.",
+    text: "Making someone's work easier or their day better is what fulfils me most. One person, one problem at a time.",
   },
   {
     icon: <TbWorld />,
     title: "People and the planet",
-    text: "I care about humanity and the world we are shaping, and about technology, AI included, being used to make both better.",
+    text: "Technology, AI included, should make life better for people and the world we share. That is the standard I build to.",
   },
   {
     icon: <TbCoffee />,
-    title: "Giving, and filling my cup",
-    text: "I give a lot, and I have learned to fill my own cup too, so I can keep showing up fully for others.",
+    title: "Impact that lasts",
+    text: "I give fully and keep growing, so the people who count on me get my best, consistently.",
   },
 ];
 
