@@ -16,8 +16,8 @@ import CTA from "../components/sections/home/CTA";
 const DRIVES = [
   {
     icon: <TbHeartHandshake />,
-    title: "Helping people",
-    text: "Making someone's work easier or their day better is what fulfils me most. One person, one problem at a time.",
+    title: "Being the change",
+    text: "I try to be the change I want to see in the world: making someone's work easier or their day better, one person at a time.",
   },
   {
     icon: <TbWorld />,
@@ -122,7 +122,7 @@ export default function About() {
         <div className="container-custom">
           <div className="ab-head" data-reveal>
             <p className="section-label">WHAT DRIVES ME</p>
-            <h2>Impact, one person at a time</h2>
+            <h2>Humanity</h2>
           </div>
           <div className="ab-bring-grid">
             {DRIVES.map((d, i) => (
