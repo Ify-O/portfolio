@@ -14,7 +14,7 @@ import { PROOF_POINTS } from "../data/profile";
 const NOW = [
   {
     title: "Consultative partnership",
-    text: "Build long-term relationships with high-value Google Ads clients across the UK and Ireland, and consult with them to understand their goals for each quarter.",
+    text: "Build long-term relationships with high-value clients across the UK and Ireland, and consult with them to understand their goals for each quarter.",
   },
   {
     title: "Strategy and revenue growth",
@@ -22,7 +22,7 @@ const NOW = [
   },
   {
     title: "Data analysis",
-    text: "Analyse account and campaign data to see what is working and why, and use it to report strategically and shape the next move.",
+    text: "Analyse account data to see what is working and why, and use it to report strategically and shape the next move.",
   },
   {
     title: "AI in the daily work",

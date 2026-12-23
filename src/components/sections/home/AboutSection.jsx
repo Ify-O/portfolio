@@ -188,7 +188,7 @@ export default function AboutSection() {
         <aside className="about-side" data-reveal>
           <p className="section-label">ABOUT ME</p>
 
-          <h2 className="about-title">AI at the core of how I work.</h2>
+          <h2 className="about-title">People first, with AI at the core.</h2>
 
           <p className="about-description">{BIO}</p>
 
