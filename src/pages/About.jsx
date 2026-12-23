@@ -7,8 +7,8 @@ import {
   TbClockCheck,
   TbHierarchy3,
   TbHeartHandshake,
-  TbWorld,
-  TbCoffee,
+  TbPlant,
+  TbDoorEnter,
 } from "react-icons/tb";
 
 import CTA from "../components/sections/home/CTA";
@@ -17,17 +17,17 @@ const DRIVES = [
   {
     icon: <TbHeartHandshake />,
     title: "Being the change",
-    text: "I try to be the change I want to see in the world: making someone's work easier or their day better, one person at a time.",
+    text: "Being the change I want to see in the world: making an impact one change, and one person, at a time.",
   },
   {
-    icon: <TbWorld />,
-    title: "People and the planet",
-    text: "Technology, AI included, should make life better for people and the world we share. That is the standard I build to.",
+    icon: <TbPlant />,
+    title: "Realising my potential",
+    text: "I keep learning and stretching into everything I can be. That growth is what fulfils me.",
   },
   {
-    icon: <TbCoffee />,
-    title: "Impact that lasts",
-    text: "I give fully and keep growing, so the people who count on me get my best, consistently.",
+    icon: <TbDoorEnter />,
+    title: "Opening doors",
+    text: "Every door I walk through, I want to hold open for the people coming after me.",
   },
 ];
 
