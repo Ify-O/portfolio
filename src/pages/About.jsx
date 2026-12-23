@@ -170,13 +170,14 @@ export default function About() {
             </p>
             <p>
               At my core, I care about people. When I&apos;m not working,
-              you&apos;ll find me with friends. If not with friends, then
-              volunteering, listening or helping out where I can. And if not
-              there, with my family.
+              you&apos;ll usually find me with friends and family, or out
+              helping where I can, through volunteering, a charity hike or
+              anything for a good cause. I&apos;m always up for one.
             </p>
             <p className="ab-life-quote">
-              I love to laugh and find happiness in the little things. Balance,
-              and time with the people I love, is what keeps me grounded.
+              I love to laugh and find joy in the little things. My faith,
+              balance and time with the people I love are what keep me
+              grounded.
             </p>
           </div>
         </div>
