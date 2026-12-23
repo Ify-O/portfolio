@@ -21,7 +21,7 @@ export const HEADLINE_LEAD = "I turn business problems into";
 
 export const HEADLINE_PHRASES = [
   "AI agents that do real work.",
-  "campaigns that grow revenue.",
+  "client relationships that grow revenue.",
   "workflows that run themselves.",
   "sales pipelines that connect.",
   "data you can act on.",
@@ -29,13 +29,13 @@ export const HEADLINE_PHRASES = [
 ];
 
 export const HEADLINE_SCREEN_READER_TEXT =
-  "I turn business problems into AI agents that do real work, campaigns that grow revenue, workflows that run themselves, sales pipelines that connect, data you can act on, and solutions that launch fast and scale.";
+  "I turn business problems into AI agents that do real work, client relationships that grow revenue, workflows that run themselves, sales pipelines that connect, data you can act on, and solutions that launch fast and scale.";
 
-export const ROLES = ["AI & Automation", "Paid Media", "Web & Cloud"];
+export const ROLES = ["Strategic Growth", "AI & Automation", "Web & Cloud"];
 
 export const PROOF_POINTS = [
   { value: "8+ yrs", label: "Sales, business development and client relationships" },
-  { value: "2+ yrs", label: "Paid media across Google, Meta and TikTok" },
+  { value: "Today", label: "High-value account strategist, Google Ads: scaling accounts, revenue growth and campaign optimisation" },
   { value: "Tech & AI", label: "AWS certified, trained in software development and AI" },
   { value: "Master's", label: "in Business Management, Magna Cum Laude" },
 ];
@@ -43,18 +43,19 @@ export const PROOF_POINTS = [
 // ---------- About ----------
 
 export const BIO =
-  "I work where business, technology and AI intersect. Today I manage high-value Google Ads accounts across the UK and Ireland. Before that, I founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue. I build with Claude and Gemini, write software and deploy to the cloud, so I can take an idea from strategy to a working tool.";
+  "I have always found myself where business and technology intersect, and more recently AI. What drives me is creating solutions that help people. Today I manage relationships and growth strategy for high-value clients across the UK and Ireland markets. Before that, I founded and scaled a B2B wholesale business to eight-figure (₦) annual revenue. I also build AI agents, software and cloud solutions, so I can take an idea from strategy to a working solution.";
 
 export const MISSION =
-  "Put AI to work where it saves teams time and wins them customers: in their campaigns, their CRM and their website. Always responsibly, with data protected, decisions explainable and a human in the loop where it matters.";
+  "Help people and teams get time back for the work that matters: using AI to make sales teams and customer relationships more productive, so companies save time and win customers. Always ethically and responsibly, with people's data protected, decisions explainable and a human in the loop where it matters.";
 
 export const TOP_SKILLS = [
+  "Strategic account management",
+  "Consultative sales",
+  "Client relationships",
+  "Revenue growth & upselling",
   "AI agents & automation",
   "Claude AI",
   "Gemini",
-  "Paid media",
-  "Strategic account management",
-  "Revenue growth & upselling",
   "CRM & integrations",
   "Data analysis",
   "Software development",
@@ -63,29 +64,41 @@ export const TOP_SKILLS = [
   "Responsible AI & data privacy",
   "Business development",
   "Negotiation",
+  "Paid media",
+];
+
+export const SOFT_SKILLS = [
+  "Active listening",
+  "Empathy",
+  "Building trust",
+  "Clear communication",
+  "Problem solving",
+  "Adaptability",
+  "Curiosity",
+  "Integrity",
 ];
 
 export const EXPERTISE = [
   {
-    icon: "sparkles",
-    title: "AI Agents & Automation",
+    icon: "growth",
+    title: "Account Strategy & Client Relationships",
     core: true,
-    text: "I design and build AI agents and automations with Claude and Gemini that take repetitive work off a team's plate. Kiakia, my customer inbox, connects to Claude through MCP so an assistant can draft replies for a person to approve.",
+    text: "8+ years in sales, business development and account management: consultative conversations, long-term client relationships and strategies that grow revenue, including founding and scaling my own B2B business.",
   },
   {
-    icon: "growth",
-    title: "Business & Client Growth",
-    text: "8+ years in sales and client relationships, including founding and scaling my own B2B business.",
+    icon: "sparkles",
+    title: "AI Agents & Automation",
+    text: "I design and build AI agents and automations that take repetitive work off a team's plate, and use AI every day to analyse, plan and move faster. Kiakia, my customer inbox, lets an assistant draft replies for a person to approve.",
   },
   {
     icon: "chart",
-    title: "Paid Media",
-    text: "High-value Google Ads accounts and paid social on Meta and TikTok, with AI speeding up research, ad copy, testing and reporting.",
+    title: "Data & Insight",
+    text: "Account and customer data analysed to understand what is working, then turned into a clear strategy and next steps.",
   },
   {
     icon: "plug",
-    title: "CRM, Data & Integrations",
-    text: "CRMs, forms and ad platforms connected, and AI used to turn account and campaign data into clear next steps.",
+    title: "CRM & Integrations",
+    text: "CRMs, forms and business tools connected, so customer information reaches the people who need it.",
   },
   {
     icon: "web",
@@ -110,8 +123,9 @@ export const EXPERIENCE = [
     company: "TP · UK & Ireland",
     period: "Oct 2026 to present",
     points: [
-      "Build relationships with high-value Google Ads clients across the UK and Ireland.",
-      "Find optimisation and growth opportunities in their accounts and pitch strategic solutions that drive revenue growth.",
+      "Manage consultative, long-term relationships with high-value clients across the UK and Ireland, starting from their goals for each quarter.",
+      "Analyse account data to find growth opportunities and pitch strategic solutions that drive revenue.",
+      "Use AI daily to speed up research, analysis and reporting.",
     ],
   },
   {
@@ -119,8 +133,8 @@ export const EXPERIENCE = [
     company: "The Props & Interiors Brand · Freelance, remote",
     period: "Mar 2025 to Jun 2026",
     points: [
-      "Planned and managed paid social campaigns on Meta (Facebook, Instagram, WhatsApp) and TikTok: setup, audience targeting, budgets, and writing and testing ad creative.",
-      "Qualified and nurtured inbound leads from paid campaigns, moving more of them through the pipeline to a sale.",
+      "Qualified and nurtured inbound leads, moving more of them through the pipeline to a sale.",
+      "Planned and ran paid social campaigns on Meta and TikTok to bring in new leads.",
       "Used AI and digital tools to make engagement and communication workflows faster and more effective.",
     ],
   },
@@ -286,7 +300,7 @@ export const PROJECTS = [
     problem:
       "Small businesses that sell through chat lose customers when replies are slow and messages are scattered across apps.",
     action:
-      "Built one inbox for every channel with a Python, FastAPI and PostgreSQL back end and a React and TypeScript front end, run with Docker. It ranks who is waiting longest, turns voice notes into text and sends payment links. Through the Anthropic API and MCP, Claude can draft replies that the owner approves before anything is sent. I used Claude as a coding assistant to build faster, with every change reviewed and covered by automated tests.",
+      "Built one inbox for every channel with a Python, FastAPI and PostgreSQL back end and a React and TypeScript front end, run with Docker. It ranks who is waiting longest, turns voice notes into text and sends payment links. Through the Anthropic API and MCP, Claude can draft replies that the owner approves before anything is sent. I led it from idea to working product: the design, the architecture and the testing, with every change reviewed and covered by automated tests.",
     result:
       "A working product with a demo mode across six platforms, customer privacy controls, and export of opted-in customers to Google Ads.",
     tags: ["AI agent", "Claude", "MCP", "Python", "FastAPI", "PostgreSQL", "React"],
@@ -302,7 +316,7 @@ export const PROJECTS = [
     problem:
       "Trinillian Digital, a digital agency, needed a website that takes bookings and enquiries without putting its clients' data at risk.",
     action:
-      "Built the company's site with Node.js and Express, plain HTML, CSS and JavaScript: every form field encrypted with AES-256-GCM, a two-factor admin area, email-confirmed bookings, CSRF protection, a strict content security policy and accessibility checked throughout. Claude helped me build and review faster; the security work is verified by automated tests.",
+      "Built the company's site with Node.js and Express, plain HTML, CSS and JavaScript: every form field encrypted with AES-256-GCM, a two-factor admin area, email-confirmed bookings, CSRF protection, a strict content security policy and accessibility checked throughout. I planned the security approach and led the build, using Claude for faster code review, and every protection is verified by automated tests.",
     result:
       "Every finding from an independent security review fixed and covered by automated tests. Launching soon.",
     tags: ["Node.js", "Express", "AES-256-GCM", "2FA", "CSP", "Accessibility"],
@@ -314,9 +328,9 @@ export const PROJECTS = [
     cover: "scroll",
     featured: true,
     problem:
-      "Retailers needed an easy way to discover a wholesale range and get in touch.",
+      "A wholesale jewelry brand needed an easy way for retailers to discover its range and get in touch with the business.",
     action:
-      "Built and keep improving a responsive multi-page catalogue site in HTML, CSS and JavaScript for a wholesale jewelry brand: a premium redesign, a WhatsApp enquiry button on every product, a spam-protected contact form that checks phone numbers, and a strict content security policy with security headers. Claude helped me build and review faster.",
+      "Built and keep improving a responsive multi-page catalogue site in HTML, CSS and JavaScript: a premium redesign, a WhatsApp enquiry button on every product, a spam-protected contact form that checks phone numbers, and a strict content security policy with security headers.",
     result: "Live on Netlify, with enquiries routed straight to the business.",
     tags: ["HTML", "CSS", "JavaScript", "Netlify", "CSP", "WhatsApp"],
     live: "https://wholesaleaccessorieshub.netlify.app/",

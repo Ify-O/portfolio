@@ -17,6 +17,7 @@ import {
   BIO,
   MISSION,
   TOP_SKILLS,
+  SOFT_SKILLS,
   EXPERTISE,
   EXPERIENCE,
   CERTIFICATIONS,
@@ -188,7 +189,7 @@ export default function AboutSection() {
         <aside className="about-side" data-reveal>
           <p className="section-label">ABOUT ME</p>
 
-          <h2 className="about-title">AI at the core of how I work.</h2>
+          <h2 className="about-title">People first, with AI at the core.</h2>
 
           <p className="about-description">{BIO}</p>
 
@@ -200,6 +201,13 @@ export default function AboutSection() {
           <h3 className="skills-heading">Top skills</h3>
           <ul className="skill-list">
             {TOP_SKILLS.map((skill) => (
+              <li key={skill}>{skill}</li>
+            ))}
+          </ul>
+
+          <h3 className="skills-heading">How I work with people</h3>
+          <ul className="skill-list skill-list-soft">
+            {SOFT_SKILLS.map((skill) => (
               <li key={skill}>{skill}</li>
             ))}
           </ul>

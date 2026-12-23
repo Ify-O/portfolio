@@ -48,7 +48,7 @@ import { TbAddressBook, TbDatabase, TbBriefcase, TbSend } from "react-icons/tb";
 // To add a tool: add { icon, name } to the right row.
 const ROWS = [
   {
-    label: "AI, marketing and business tools",
+    label: "AI, business and growth tools",
     tools: [
       { icon: <SiClaude />, name: "Claude" },
       { icon: <SiGooglegemini />, name: "Gemini" },
